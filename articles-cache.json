@@ -1,18 +1,1259 @@
 {
   "articles": [
     {
-      "id": "aHR0cHM6Ly9odWdn",
-      "title": "AutoFA: Towards Targeted AI Improvement",
-      "summary": "",
-      "url": "https://huggingface.co/blog/nvidia/autofa",
+      "id": "aHR0cHM6Ly9pbXBv",
+      "title": "Import AI 484: Semi-autonomous AI research; Google's cell LLM; and a love letter for an AI",
+      "summary": "Who decides about the moon?",
+      "url": "https://importai.substack.com/p/import-ai-484-semi-autonomous-ai",
+      "image": "https://substackcdn.com/image/fetch/$s_!3yYS!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd6d17996-2bef-40a4-abe3-be72a0e8a227_258x258.png",
+      "publishedAt": "Mon, 07 Dec 2026 14:02:45 GMT",
+      "source": "Import AI",
+      "category": "general",
+      "tags": [
+        "ai",
+        "research",
+        "analysis"
+      ]
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cu",
+      "title": "The Download: OpenAI’s chief scientist has an AI slowdown plan",
+      "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. OpenAI’s chief scientist: “We must establish a stopping point” —Will Douglas Heaven Each time I speak to OpenAI’s chief scientist, Jakub Pachocki, he sounds more worried about the future than he…",
+      "url": "https://www.technologyreview.com/2026/12/07/1151275/the-download-openai-chief-scientist-ai-slowdown/",
       "image": null,
-      "publishedAt": "Mon, 30 Nov 2026 13:56:10 GMT",
+      "publishedAt": "Mon, 07 Dec 2026 13:10:00 +0000",
+      "source": "MIT Technology Review",
+      "category": "general",
+      "tags": [
+        "ai",
+        "research"
+      ]
+    },
+    {
+      "id": "aHR0cHM6Ly9raW0t",
+      "title": "The smooth 4D Poincaré conjecture is false",
+      "summary": "Comments",
+      "url": "https://kim-em.github.io/blog/2026-12-5-the-smooth-4d-poincar-conjecture-is-apparently-false/",
+      "image": null,
+      "publishedAt": "Mon, 07 Dec 2026 11:53:21 +0000",
+      "source": "Hacker News",
+      "category": "general",
+      "tags": [
+        "ai",
+        "industry",
+        "tech"
+      ]
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cu",
+      "title": "RCE Exploit in TeamViewer",
+      "summary": "Comments",
+      "url": "https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/",
+      "image": null,
+      "publishedAt": "Mon, 07 Dec 2026 11:35:17 +0000",
+      "source": "Hacker News",
+      "category": "general",
+      "tags": [
+        "ai",
+        "industry",
+        "tech"
+      ]
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cu",
+      "title": "OpenAI’s chief scientist: “We must establish a stopping point”",
+      "summary": "Each time I speak to OpenAI’s chief scientist, Jakub Pachocki, he sounds more worried about the future than he did the time before. “The scenario I am most concerned about is that we will enter an arms race on AI,” he told me last Tuesday. “I’m worried that unchecked development could lead to systems that…",
+      "url": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/",
+      "image": null,
+      "publishedAt": "Mon, 07 Dec 2026 11:21:08 +0000",
+      "source": "MIT Technology Review",
+      "category": "general",
+      "tags": [
+        "ai",
+        "research"
+      ]
+    },
+    {
+      "id": "aHR0cHM6Ly9zdHJh",
+      "title": "Encryption and AI, Elliptic-Curve Cryptography, NSA Nationalization",
+      "summary": "A cryptography primer, including what we do and do not know about recent breakthroughs, and how the NSA's privileged position is fundamentally changing.",
+      "url": "https://stratechery.com/2026/encryption-and-ai-elliptic-curve-cryptography-nsa-nationalization/",
+      "image": null,
+      "publishedAt": "Mon, 07 Dec 2026 11:00:00 +0000",
+      "source": "Stratechery",
+      "category": "thought-leadership",
+      "tags": [
+        "analysis",
+        "strategy",
+        "ai"
+      ]
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cu",
+      "title": "No Internet, No Problem: LoRa for an Off-Grid Alpine Hut",
+      "summary": "Comments",
+      "url": "https://www.jakobmaier.at/posts/off-grid-lora-in-the-alps/",
+      "image": null,
+      "publishedAt": "Mon, 07 Dec 2026 10:46:20 +0000",
+      "source": "Hacker News",
+      "category": "general",
+      "tags": [
+        "ai",
+        "industry",
+        "tech"
+      ]
+    },
+    {
+      "id": "aHR0cHM6Ly93YXNt",
+      "title": "Android 17 running in a browser tab on Linux compiled to WebAssembly (unkernel)",
+      "summary": "Comments",
+      "url": "https://wasmdroid.dev/",
+      "image": null,
+      "publishedAt": "Mon, 07 Dec 2026 09:06:27 +0000",
+      "source": "Hacker News",
+      "category": "general",
+      "tags": [
+        "ai",
+        "industry",
+        "tech"
+      ]
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cu",
+      "title": "Nadella Frames the New AI Contest: It's Not About How Powerful the Model Is, but How ...",
+      "summary": "Microsoft CEO Satya Nadella published a long essay, \"The Two Frontiers ... The second is \"building with intelligence\"—what enterprises can achieve with ...",
+      "url": "https://www.google.com/url?rct=j&sa=t&url=https://finance.biggo.com/news/cab216b3-7b37-4939-af5b-f21058ffa981&ct=ga&cd=CAIyGmQwOGJmNDUyMjVmZmY0ZjA6Y29tOmVuOlVT&usg=AOvVaw0xjcHuAcspVob_KPB7zB5N",
+      "image": null,
+      "publishedAt": "2026-12-07T06:54:38.000Z",
+      "source": "Satya Nadella",
+      "category": "thought-leadership",
+      "tags": [
+        "voices",
+        "enterprise",
+        "ai"
+      ]
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cu",
+      "title": "'Not every task needs an LLM': 5 points from Satya Nadella's enterprise AI playbook",
+      "summary": "Microsoft CEO Satya Nadella has said that the next phase of enterprise AI adoption will depend less on building or deploying increasingly powerful ...",
+      "url": "https://www.google.com/url?rct=j&sa=t&url=https://indianexpress.com/article/technology/artificial-intelligence/satya-nadella-enterprise-ai-playbook-microsoft-key-takeaways-10994895/&ct=ga&cd=CAIyGmQwOGJmNDUyMjVmZmY0ZjA6Y29tOmVuOlVT&usg=AOvVaw3YzGS0is2mfc3QNc_LSwDT",
+      "image": null,
+      "publishedAt": "2026-12-07T06:50:55.000Z",
+      "source": "Satya Nadella",
+      "category": "thought-leadership",
+      "tags": [
+        "voices",
+        "enterprise",
+        "ai"
+      ]
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cu",
+      "title": "MSFT Suffers Worst Week In Over 6 Years: CEO Satya Nadella Pushes For Affordable AI",
+      "summary": "Fresh off a sharp stock selloff, Microsoft CEO Satya Nadella said the next AI ... He said that many enterprise tasks have reached a point where ...",
+      "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.tradingview.com/news/stocktwits:1c196fa31094b:0-msft-suffers-worst-week-in-over-6-years-ceo-satya-nadella-pushes-for-affordable-ai/&ct=ga&cd=CAIyGmQwOGJmNDUyMjVmZmY0ZjA6Y29tOmVuOlVT&usg=AOvVaw2XCbnsan7hdlqK4GqFcrin",
+      "image": null,
+      "publishedAt": "2026-12-07T06:16:20.000Z",
+      "source": "Satya Nadella",
+      "category": "thought-leadership",
+      "tags": [
+        "voices",
+        "enterprise",
+        "ai"
+      ]
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cu",
+      "title": "Microsoft CEO Satya Nadella Outlines New AI Competition Logic - KuCoin",
+      "summary": "Microsoft CEO Satya Nadella Outlines New AI Competition Logic. icon ... Nadella recommended that enterprises dynamically allocate AI models ...",
+      "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.kucoin.com/news/flash/microsoft-ceo-satya-nadella-outlines-new-ai-competition-logic&ct=ga&cd=CAIyGmQwOGJmNDUyMjVmZmY0ZjA6Y29tOmVuOlVT&usg=AOvVaw1PwOM-SZvhw1D8USnooXCQ",
+      "image": null,
+      "publishedAt": "2026-12-07T06:03:41.000Z",
+      "source": "Satya Nadella",
+      "category": "thought-leadership",
+      "tags": [
+        "voices",
+        "enterprise",
+        "ai"
+      ]
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cu",
+      "title": "MSFT Suffers Worst Week In Over 6 Years: CEO Satya Nadella Pushes For Affordable AI",
+      "summary": "He said that many enterprise tasks have reached a point where adding model capabilities adds little extra value. ... Microsoft CEO Satya Nadella Pitches ...",
+      "url": "https://www.google.com/url?rct=j&sa=t&url=https://finance.yahoo.com/markets/stocks/articles/msft-suffers-worst-week-over-054333094.html&ct=ga&cd=CAIyGmQwOGJmNDUyMjVmZmY0ZjA6Y29tOmVuOlVT&usg=AOvVaw0q4X4dBLTwM16KA8R3ZvQM",
+      "image": null,
+      "publishedAt": "2026-12-07T05:59:03.000Z",
+      "source": "Satya Nadella",
+      "category": "thought-leadership",
+      "tags": [
+        "voices",
+        "enterprise",
+        "ai"
+      ]
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cu",
+      "title": "Beyond The AI Hype, Satya Nadella Says Business Returns Will Decide The Real Winners",
+      "summary": "Microsoft CEO Satya Nadella urges businesses to prioritise measurable AI outcomes, lower operational costs and stronger financial returns over ...",
+      "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.freepressjournal.in/business/beyond-the-ai-hype-satya-nadella-says-business-returns-will-decide-the-real-winners&ct=ga&cd=CAIyGmQwOGJmNDUyMjVmZmY0ZjA6Y29tOmVuOlVT&usg=AOvVaw06Hara4KW5lec0-66alEeZ",
+      "image": null,
+      "publishedAt": "2026-12-07T05:48:04.000Z",
+      "source": "Satya Nadella",
+      "category": "thought-leadership",
+      "tags": [
+        "voices",
+        "enterprise",
+        "ai"
+      ]
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cu",
+      "title": "Microsoft CEO Satya Nadella proposes measuring AI value by task outcomes and costs.",
+      "summary": "Microsoft CEO Satya Nadella proposes measuring AI value by task outcomes and costs. ... enterprise integration. The third example comes from ...",
+      "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.kucoin.com/news/flash/microsoft-ceo-satya-nadella-proposes-measuring-ai-value-by-task-outcomes-and-costs&ct=ga&cd=CAIyGmQwOGJmNDUyMjVmZmY0ZjA6Y29tOmVuOlVT&usg=AOvVaw096JZB3_OHkvyyYDKPACY_",
+      "image": null,
+      "publishedAt": "2026-12-07T03:13:41.000Z",
+      "source": "Satya Nadella",
+      "category": "thought-leadership",
+      "tags": [
+        "voices",
+        "enterprise",
+        "ai"
+      ]
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cu",
+      "title": "Governance, not models, will be the AI moat as agents scale: Snowflake CEO Sridhar Ramaswamy",
+      "summary": "5. AI will transform how teams work and are structured: Microsoft's Satya Nadella on buyout offer to 60,000 employees. image4. 6. Italy urges firms ...",
+      "url": "https://www.google.com/url?rct=j&sa=t&url=http://economictimes.indiatimes.com/tech/artificial-intelligence/governance-not-models-will-be-the-ai-moat-as-agents-scale-snowflake-ceo-sridhar-ramaswamy/articleshow/136513230.cms&ct=ga&cd=CAIyGmQwOGJmNDUyMjVmZmY0ZjA6Y29tOmVuOlVT&usg=AOvVaw0O1d9emAbP5rZxFOiEqHkI",
+      "image": null,
+      "publishedAt": "2026-12-07T03:03:18.000Z",
+      "source": "Satya Nadella",
+      "category": "thought-leadership",
+      "tags": [
+        "voices",
+        "enterprise",
+        "ai"
+      ]
+    },
+    {
+      "id": "aHR0cHM6Ly92ZW50",
+      "title": "One confidently wrong answer can drive employees away from AI. Here’s how a VC firm built its Claude integration around that risk",
+      "summary": "Fifty-seven percent of enterprises have watched an AI agent be confidently wrong, according to VentureBeat's own survey of 101 companies this year. I would guess the real number is higher, because the wrong answers that matter are the ones nobody reports. Someone asks, gets a confident answer, acts on it, finds out later, and quietly stops using the tool. No ticket, no post-mortem. The tool just goes quiet. Read more",
+      "url": "https://venturebeat.com/orchestration/one-confidently-wrong-answer-can-drive-employees-away-from-ai-heres-how-a-vc-firm-built-its-claude-integration-around-that-risk",
+      "image": "https://images.ctfassets.net/jdtwqhzvc2n1/4WYm3OHJPD6SglvlgX1U1k/3fefce4a2df1c7de38062582015bd6ff/u7277289442_Make_--ar_169_--edit_httpss.mj.runYHBfdO0x4mQ_--v_6b0e136c-e401-408c-a540-c6ace8bdf4ce_0.png?w=1200&q=80",
+      "publishedAt": "Sun, 06 Dec 2026 23:00:00 GMT",
+      "source": "VentureBeat AI",
+      "category": "general",
+      "tags": [
+        "ai",
+        "enterprise"
+      ]
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cu",
+      "title": "If You Get a Strong M&A Offer, Should You Sell? - SaaStr",
+      "summary": "FREE AI Workshops · Join! (Free). If You Get a Strong M&A Offer, Should You Sell? by Jason Lemkin | Blog Posts. This is one of the hardest calls a ...",
+      "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.saastr.com/if-you-get-a-strong-ma-offer-should-you-sell/&ct=ga&cd=CAIyGjM4OTY0Y2JmNmI1NzkwMjc6Y29tOmVuOlVT&usg=AOvVaw3DDu1Ps9YcOKKF03PRApGW",
+      "image": null,
+      "publishedAt": "2026-12-06T21:13:56.000Z",
+      "source": "Jason Lemkin",
+      "category": "thought-leadership",
+      "tags": [
+        "voices",
+        "saas",
+        "ai"
+      ]
+    },
+    {
+      "id": "aHR0cHM6Ly92ZW50",
+      "title": "When AI agents rewrite their own workflows, a one-time safety review is no longer enough",
+      "summary": "For two years, recursive self-improvement (RSI) sat in a strange corner of the AI conversation — alignment researchers argued about it, product teams ignored it, investors filed it under AGI timelines. That gap, however, is closing faster than most people imagined. Read more",
+      "url": "https://venturebeat.com/orchestration/when-ai-agents-rewrite-their-own-workflows-a-one-time-safety-review-is-no-longer-enough",
+      "image": "https://images.ctfassets.net/jdtwqhzvc2n1/2wuaIMEbPAxxTpaqlPDRfI/1fdc4b9cb8c52121e274751e71f0e0ef/u7277289442_How_to_cut_the_cost_of_running_AI_agents_by_reser_0e6d3745-7929-43c8-baa4-bdb3b479cab6_0.png?w=1200&q=80",
+      "publishedAt": "Sun, 06 Dec 2026 17:00:00 GMT",
+      "source": "VentureBeat AI",
+      "category": "general",
+      "tags": [
+        "ai",
+        "enterprise"
+      ]
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cu",
+      "title": "FirstRun",
+      "summary": "Discussion | Link",
+      "url": "https://www.producthunt.com/products/firstrun",
+      "image": null,
+      "publishedAt": "2026-12-06T16:56:06.000Z",
+      "source": "Product Hunt AI",
+      "category": "saas",
+      "tags": [
+        "ai",
+        "products",
+        "launches"
+      ]
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cu",
+      "title": "Prestream",
+      "summary": "Discussion | Link",
+      "url": "https://www.producthunt.com/products/prestream",
+      "image": null,
+      "publishedAt": "2026-12-06T15:47:49.000Z",
+      "source": "Product Hunt AI",
+      "category": "saas",
+      "tags": [
+        "ai",
+        "products",
+        "launches"
+      ]
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cu",
+      "title": "Index for Mac",
+      "summary": "Discussion | Link",
+      "url": "https://www.producthunt.com/products/unite-for-macos",
+      "image": null,
+      "publishedAt": "2026-12-06T15:37:59.000Z",
+      "source": "Product Hunt AI",
+      "category": "saas",
+      "tags": [
+        "ai",
+        "products",
+        "launches"
+      ]
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cu",
+      "title": "Cognition's Scott Wu: AI Turns Capital Into Labor, and That Makes Capital the Moat - BigGo Finance",
+      "summary": "His counter to the \"AI is saturating\" argument — which he credits to a dinner-table debate with Databricks CEO Ali Ghodsi — is the GDP test. If AI had ...",
+      "url": "https://www.google.com/url?rct=j&sa=t&url=https://finance.biggo.com/news/ce8667d3abdb6e82&ct=ga&cd=CAIyGmEyNDIyNTE2ZDVmMjc1ODI6Y29tOmVuOlVT&usg=AOvVaw37EADUJ1-Xg48nKREvlGXt",
+      "image": null,
+      "publishedAt": "2026-12-06T14:15:13.000Z",
+      "source": "Ali Ghodsi",
+      "category": "thought-leadership",
+      "tags": [
+        "voices",
+        "enterprise",
+        "ai"
+      ]
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cu",
+      "title": "Morrow - Company Brain / Company OS",
+      "summary": "Discussion | Link",
+      "url": "https://www.producthunt.com/products/morrow-5",
+      "image": null,
+      "publishedAt": "2026-12-06T12:03:26.000Z",
+      "source": "Product Hunt AI",
+      "category": "saas",
+      "tags": [
+        "ai",
+        "products",
+        "launches"
+      ]
+    },
+    {
+      "id": "aHR0cHM6Ly90aGVz",
+      "title": "The Sequence Radar: AI Is Getting Useful. Please Update Your Locks.",
+      "summary": "Google’s new medical models, Cognition’s $78 billion valuation and this week’s cyber warnings reveal the price of cheaper intelligence.",
+      "url": "https://thesequence.substack.com/p/the-sequence-radar-ai-is-getting",
+      "image": "https://substackcdn.com/image/fetch/$s_!E2Hg!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F177d1a5a-0459-4dae-912d-b8430ca5d132_1456x816.png",
+      "publishedAt": "Sun, 06 Dec 2026 12:00:29 GMT",
+      "source": "TheSequence",
+      "category": "general",
+      "tags": [
+        "ai",
+        "ml",
+        "research"
+      ]
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cu",
+      "title": "Motn 2.0",
+      "summary": "Discussion | Link",
+      "url": "https://www.producthunt.com/products/motn-ai",
+      "image": null,
+      "publishedAt": "2026-12-06T02:20:33.000Z",
+      "source": "Product Hunt AI",
+      "category": "saas",
+      "tags": [
+        "ai",
+        "products",
+        "launches"
+      ]
+    },
+    {
+      "id": "aHR0cHM6Ly9vcGVu",
+      "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+      "summary": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
+      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+      "image": null,
+      "publishedAt": "Sat, 05 Dec 2026 09:00:00 GMT",
+      "source": "OpenAI Blog",
+      "category": "general",
+      "tags": [
+        "ai",
+        "research",
+        "models"
+      ]
+    },
+    {
+      "id": "aHR0cHM6Ly92ZW50",
+      "title": "After the NSA's encryption warning, a former Navy cryptologist recommends upgrading key exchange before digital signatures",
+      "summary": "The U.K.’s National Cyber Security Centre (NCSC) confirmed Thursday that a new cryptographic discovery affects algorithms now in use, The Record reported. One day earlier, the NSA advised national security system owners, operators and vendors to “immediately accelerate” their transition to post-quantum cryptography, which is designed to resist attacks from quantum computers. Neither agency has said which algorithms the discovery affects. Read more",
+      "url": "https://venturebeat.com/security/after-the-nsas-encryption-warning-a-former-navy-cryptologist-recommends-upgrading-key-exchange-before-digital-signatures",
+      "image": "https://images.ctfassets.net/jdtwqhzvc2n1/6M0RvAT6QyVNim9KBQ00FP/da8004efa61726dd85680c9344804641/Gemini_Generated_Image_43xzow43xzow43xz.jpeg?w=1200&q=80",
+      "publishedAt": "Fri, 04 Dec 2026 21:13:57 GMT",
+      "source": "VentureBeat AI",
+      "category": "general",
+      "tags": [
+        "ai",
+        "enterprise"
+      ]
+    },
+    {
+      "id": "aHR0cHM6Ly92ZW50",
+      "title": "Qwen4-35B-A3B stuns: a small, fast, cheap Apache 2.0 open weights model that can run locally on standard laptops",
+      "summary": "Alibaba released Qwen4-35B-A3B on Hugging Face and ModelScope, introducing the first open-weight model in its fourth-generation family under the permissive Apache 2.0 license. Read more",
+      "url": "https://venturebeat.com/technology/qwen4-35b-a3b-stuns-a-small-fast-cheap-apache-2-0-open-weights-model-that-can-run-locally-on-standard-laptops",
+      "image": "https://images.ctfassets.net/jdtwqhzvc2n1/5kaScbOtghqxTBW6mY73Ur/1742f9bcdfa7fb0787f22f9588346545/Tiny_capybara_lifts_a_giant_purple_barbell__1_.png?w=1200&q=80",
+      "publishedAt": "Fri, 04 Dec 2026 19:44:49 GMT",
+      "source": "VentureBeat AI",
+      "category": "general",
+      "tags": [
+        "ai",
+        "enterprise"
+      ]
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cu",
+      "title": "2026 World Tour NY Keynote in Under 5 Minutes",
+      "summary": "",
+      "url": "https://www.salesforce.com/news/linked-content/2026-world-tour-ny-keynote-in-under-5-minutes/",
+      "image": null,
+      "publishedAt": "Fri, 04 Dec 2026 18:00:31 +0000",
+      "source": "Salesforce News",
+      "category": "saas",
+      "tags": [
+        "crm",
+        "enterprise",
+        "ai"
+      ]
+    },
+    {
+      "id": "aHR0cHM6Ly9zdHJh",
+      "title": "2026.49: Agent Questions",
+      "summary": "The best Stratechery content from the week of November 30, 2026, including commerce and definitions, Amazon's full stack approach, and purges and politics.",
+      "url": "https://stratechery.com/2026/agent-questions/",
+      "image": null,
+      "publishedAt": "Fri, 04 Dec 2026 18:00:00 +0000",
+      "source": "Stratechery",
+      "category": "thought-leadership",
+      "tags": [
+        "analysis",
+        "strategy",
+        "ai"
+      ]
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cu",
+      "title": "numen",
+      "summary": "Discussion | Link",
+      "url": "https://www.producthunt.com/products/numen-2",
+      "image": null,
+      "publishedAt": "2026-12-04T17:37:32.000Z",
+      "source": "Product Hunt AI",
+      "category": "saas",
+      "tags": [
+        "ai",
+        "products",
+        "launches"
+      ]
+    },
+    {
+      "id": "aHR0cHM6Ly9vcGVu",
+      "title": "Expanding AI access for California’s public servants",
+      "summary": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
+      "url": "https://openai.com/index/expanding-ai-access-california-government",
+      "image": null,
+      "publishedAt": "Fri, 04 Dec 2026 16:00:00 GMT",
+      "source": "OpenAI Blog",
+      "category": "general",
+      "tags": [
+        "ai",
+        "research",
+        "models"
+      ]
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cu",
+      "title": "Don’t vibe code your CRM — vibe code with it",
+      "summary": "As AI lowers the cost of writing code, enterprises are discovering where DIY pays off — and why security, compliance, and business logic still belong on an established platform.",
+      "url": "https://www.salesforce.com/news/stories/vibe-code-with-your-crm/",
+      "image": null,
+      "publishedAt": "Fri, 04 Dec 2026 16:00:00 +0000",
+      "source": "Salesforce News",
+      "category": "saas",
+      "tags": [
+        "crm",
+        "enterprise",
+        "ai"
+      ]
+    },
+    {
+      "id": "aHR0cHM6Ly9hd3Mu",
+      "title": "Monitor AWS Quick and Kiro usage and adoption across your organization",
+      "summary": "AWS Quick provides native usage datasets that record who uses Quick and Kiro, how much, and where agent hours go. This post shows how to set up the four usage datasets, ask questions about them in plain language, control who can read them, and extend them with Kiro and organizational data.",
+      "url": "https://aws.amazon.com/blogs/machine-learning/monitor-aws-quick-and-kiro-usage-and-adoption-across-your-organization/",
+      "image": null,
+      "publishedAt": "Fri, 04 Dec 2026 15:47:36 +0000",
+      "source": "AWS Machine Learning",
+      "category": "saas",
+      "tags": [
+        "cloud",
+        "mlops",
+        "enterprise"
+      ]
+    },
+    {
+      "id": "aHR0cHM6Ly9odWdn",
+      "title": "Ash: a leading Physical AI model built for the edge",
+      "summary": "",
+      "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+      "image": null,
+      "publishedAt": "Fri, 04 Dec 2026 15:30:06 GMT",
       "source": "Hugging Face Blog",
       "category": "general",
       "tags": [
         "ai",
         "open-source",
         "models"
+      ]
+    },
+    {
+      "id": "aHR0cHM6Ly9kYXNo",
+      "title": "Formally verifying Erlang/Elixir programs with embedded Lean proofs",
+      "summary": "Comments",
+      "url": "https://dashbit.co/blog/formally-verifying-erlang-elixir-programs-with-lean",
+      "image": null,
+      "publishedAt": "Fri, 04 Dec 2026 14:40:18 +0000",
+      "source": "Hacker News",
+      "category": "general",
+      "tags": [
+        "ai",
+        "industry",
+        "tech"
+      ]
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cu",
+      "title": "The Download: Air-breathing satellites and AI’s drug industry takeover",
+      "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. Air-breathing engines are in a race for the lowest Earth orbits An international race is on for dominion over very low Earth orbit, the region of space closest to our planet’s…",
+      "url": "https://www.technologyreview.com/2026/12/04/1150892/the-download-air-breathing-satellites-ai-drug-industry/",
+      "image": null,
+      "publishedAt": "Fri, 04 Dec 2026 13:10:00 +0000",
+      "source": "MIT Technology Review",
+      "category": "general",
+      "tags": [
+        "ai",
+        "research"
+      ]
+    },
+    {
+      "id": "aHR0cHM6Ly9zdHJh",
+      "title": "Sharp Tech on Video: The Future of Shopping, The Amazon Obstacle, Cryptography Concerns",
+      "summary": "Sharp Tech is available on video. You have three ways to consume it: YouTube, Spotify, and here on Stratechery",
+      "url": "https://stratechery.com/2026/sharp-tech-on-video-the-future-of-shopping-the-amazon-obstacle-cryptography-concerns/",
+      "image": null,
+      "publishedAt": "Fri, 04 Dec 2026 11:34:51 +0000",
+      "source": "Stratechery",
+      "category": "thought-leadership",
+      "tags": [
+        "analysis",
+        "strategy",
+        "ai"
+      ]
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cu",
+      "title": "Here’s how AI is hijacking the drug industry from the inside",
+      "summary": "In the film Captain Phillips with Tom Hanks, a hungry-looking pirate boards a cargo ship and delivers the memorable, and menacing, line: “I am the captain now.” Lately, Anthropic, the frontier AI lab that went public in history’s largest stock offering, seems to be making a similar statement to the drug industry. Its CEO, Dario…",
+      "url": "https://www.technologyreview.com/2026/12/04/1150713/heres-how-ai-is-hijacking-the-drug-industry-from-the-inside/",
+      "image": null,
+      "publishedAt": "Fri, 04 Dec 2026 10:00:00 +0000",
+      "source": "MIT Technology Review",
+      "category": "general",
+      "tags": [
+        "ai",
+        "research"
+      ]
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cu",
+      "title": "Air-breathing engines are in a race for the lowest Earth orbits",
+      "summary": "An international race is on for dominion over very low Earth orbit, the region of space closest to our planet’s atmosphere. Multiple teams are working on technology that will allow satellites to remain in this orbit for an extended period, using a novel propulsion system that can scoop up Earth’s wispy atmosphere and use it…",
+      "url": "https://www.technologyreview.com/2026/12/04/1150807/air-breathing-electric-propulsion-race-for-very-low-earth-orbit/",
+      "image": null,
+      "publishedAt": "Fri, 04 Dec 2026 10:00:00 +0000",
+      "source": "MIT Technology Review",
+      "category": "general",
+      "tags": [
+        "ai",
+        "research"
+      ]
+    },
+    {
+      "id": "aHR0cHM6Ly92ZW50",
+      "title": "We tested 9 frontier AI models on real-world debugging: Gemini 4 Neon leads, Amazon Ergo undercuts Qwen by 6.5x, and every model missed the same trap",
+      "summary": "When enterprise engineering leaders evaluate coding models, they usually fixate on headline leaderboard scores. Yet in VentureBeat’s first internal software-engineering evaluation across nine leading AI models—including Amazon’s newly launched open-weights model, Amazon Ergo 1.0—the biggest surprises did not come from who finished first. Read more",
+      "url": "https://venturebeat.com/technology/we-tested-9-frontier-ai-models-on-real-world-debugging-gemini-4-neon-leads-amazon-ergo-undercuts-qwen-by-6-5x-and-every-model-missed-the-same-trap",
+      "image": "https://images.ctfassets.net/jdtwqhzvc2n1/6vnvYwMeW5QVUGNtsZ2tUg/1c2e0ac22c727876cfd4a1bb6f89b4e1/Lonely_programmer_beneath_a_neon_G__1_.png?w=1200&q=80",
+      "publishedAt": "Fri, 04 Dec 2026 01:51:30 GMT",
+      "source": "VentureBeat AI",
+      "category": "general",
+      "tags": [
+        "ai",
+        "enterprise"
+      ]
+    },
+    {
+      "id": "aHR0cHM6Ly9vcGVu",
+      "title": "Sierra completes 3 months of work in 2 days with Codex",
+      "summary": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.",
+      "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+      "image": null,
+      "publishedAt": "Fri, 04 Dec 2026 00:00:00 GMT",
+      "source": "OpenAI Blog",
+      "category": "general",
+      "tags": [
+        "ai",
+        "research",
+        "models"
+      ]
+    },
+    {
+      "id": "aHR0cHM6Ly9odWdn",
+      "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+      "summary": "",
+      "url": "https://huggingface.co/blog/qwen4",
+      "image": null,
+      "publishedAt": "Fri, 04 Dec 2026 00:00:00 GMT",
+      "source": "Hugging Face Blog",
+      "category": "general",
+      "tags": [
+        "ai",
+        "open-source",
+        "models"
+      ]
+    },
+    {
+      "id": "aHR0cHM6Ly9wcmVk",
+      "title": "Hardware design rules you should never break",
+      "summary": "Comments",
+      "url": "https://predictabledesigns.com/hardware-design-rules-never-break/",
+      "image": null,
+      "publishedAt": "Thu, 03 Dec 2026 23:23:49 +0000",
+      "source": "Hacker News",
+      "category": "general",
+      "tags": [
+        "ai",
+        "industry",
+        "tech"
+      ]
+    },
+    {
+      "id": "aHR0cHM6Ly92ZW50",
+      "title": "MiniMax M4 is here: a new frontier model optimized for non-Nvidia chips with open weights to come",
+      "summary": "Shanghai-based AI company MiniMax today unveiled MiniMax M4 with a promise to make the latest in its growing lineup of large language models (LLMs) available under an open weights license, though it remains restricted to the paid application programming interface (API) and MiniMax's monthly subscription coding plans to start. Read more",
+      "url": "https://venturebeat.com/technology/minimax-m4-is-here-a-new-frontier-model-optimized-for-non-nvidia-chips-with-open-weights-to-come",
+      "image": "https://images.ctfassets.net/jdtwqhzvc2n1/6NTUJU9ixb6QzORJREhTFn/2d689e103a5c35c9b5c96d9ba8fe6c06/M4_rising_over_Shanghai_skyline.png?w=1200&q=80",
+      "publishedAt": "Thu, 03 Dec 2026 19:49:35 GMT",
+      "source": "VentureBeat AI",
+      "category": "general",
+      "tags": [
+        "ai",
+        "enterprise"
+      ]
+    },
+    {
+      "id": "aHR0cHM6Ly9uZXdz",
+      "title": "The Pulse: new gig offers devs $150-$250p/h to train AI models",
+      "summary": "Also: is it the end of the IDE as a mainstream dev tool? Google bans the account of a dev who just wanted to use Antigravity, and more",
+      "url": "https://newsletter.pragmaticengineer.com/p/the-pulse-new-gig-offers-devs-150",
+      "image": "https://substackcdn.com/image/fetch/$s_!LTaV!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F54ffc450-435d-46ab-b037-491aa96b2864_1084x394.png",
+      "publishedAt": "Thu, 03 Dec 2026 17:20:57 GMT",
+      "source": "The Pragmatic Engineer",
+      "category": "saas",
+      "tags": [
+        "engineering",
+        "saas",
+        "ai"
+      ]
+    },
+    {
+      "id": "aHR0cHM6Ly92ZW50",
+      "title": "The Great Cryptography Crisis of 2026: what’s happening and what should you do about it?",
+      "summary": "Over the past week, an extraordinary chain of events has rattled the very foundations of internet security. Viral social media rumors claimed artificial intelligence had cracked the encryption protecting online banking. U.S. national security agencies issued an urgent call to overhaul digital infrastructure after frontier AI labs privately disclosed new mathematical discoveries. Read more",
+      "url": "https://venturebeat.com/security/the-great-cryptography-crisis-of-2026-whats-happening-and-what-should-you-do-about-it",
+      "image": "https://images.ctfassets.net/jdtwqhzvc2n1/3eCm0yAxJkbwHS7U2P820I/ca1760ebfa67b95b8661f1029b9a85cc/Thoughtful_man_studies_colorful_padlocks.png?w=1200&q=80",
+      "publishedAt": "Thu, 03 Dec 2026 17:05:19 GMT",
+      "source": "VentureBeat AI",
+      "category": "general",
+      "tags": [
+        "ai",
+        "enterprise"
+      ]
+    },
+    {
+      "id": "aHR0cHM6Ly9odWdn",
+      "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
+      "summary": "",
+      "url": "https://huggingface.co/blog/allenai/molmo3",
+      "image": null,
+      "publishedAt": "Thu, 03 Dec 2026 15:55:32 GMT",
+      "source": "Hugging Face Blog",
+      "category": "general",
+      "tags": [
+        "ai",
+        "open-source",
+        "models"
+      ]
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cu",
+      "title": "The AI Encryption Scare: What You Actually Need to Know (Facts and Advice Only)",
+      "summary": "How serious is it, and what should you do?",
+      "url": "https://www.thealgorithmicbridge.com/p/the-ai-encryption-scare-what-you",
+      "image": "https://substackcdn.com/image/fetch/$s_!Huwg!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc7677e48-efdd-4d1c-9af5-53510de3486d_740x415.jpeg",
+      "publishedAt": "Thu, 03 Dec 2026 14:40:52 GMT",
+      "source": "The Algorithmic Bridge",
+      "category": "thought-leadership",
+      "tags": [
+        "ai",
+        "analysis"
+      ]
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cu",
+      "title": "Rethinking governance for AI at scale",
+      "summary": "The golden rule of good design is: The most sophisticated solutions are almost invisible. A well-designed transit system gets riders where they need to go without asking them to decipher cryptic signage. A thoughtfully designed machine displays operational controls where users intuitively expect to find them. That kind of frictionless experience starts at the blueprint…",
+      "url": "https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale/",
+      "image": null,
+      "publishedAt": "Thu, 03 Dec 2026 14:00:00 +0000",
+      "source": "MIT Technology Review",
+      "category": "general",
+      "tags": [
+        "ai",
+        "research"
+      ]
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cu",
+      "title": "Building for two complementary modes of AI work",
+      "summary": "To decide how much authority to grant an AI system, first ask whether having a human in the loop would actually improve the outcome. With Gartner predicting that AI will resolve 80% of common customer service issues by 2029, more companies are weighing where to draw the line between AI assistance and AI autonomy. Consider,…",
+      "url": "https://www.technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work/",
+      "image": null,
+      "publishedAt": "Thu, 03 Dec 2026 14:00:00 +0000",
+      "source": "MIT Technology Review",
+      "category": "general",
+      "tags": [
+        "ai",
+        "research"
+      ]
+    },
+    {
+      "id": "aHR0cHM6Ly9vcGVu",
+      "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+      "summary": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.",
+      "url": "https://openai.com/business/customer-stories/intuit",
+      "image": null,
+      "publishedAt": "Thu, 03 Dec 2026 14:00:00 GMT",
+      "source": "OpenAI Blog",
+      "category": "general",
+      "tags": [
+        "ai",
+        "research",
+        "models"
+      ]
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cu",
+      "title": "The Download: A renewables power couple and encryption alarm bells",
+      "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. How renewables can work together for cheaper power —Casey Crownhart A partnership can be a beautiful thing, especially when each member’s strengths complement the other’s. I’m thinking peanut butter and jelly,…",
+      "url": "https://www.technologyreview.com/2026/12/03/1150629/the-download-wind-solar-renewables-ai-encryption-fears/",
+      "image": null,
+      "publishedAt": "Thu, 03 Dec 2026 13:10:00 +0000",
+      "source": "MIT Technology Review",
+      "category": "general",
+      "tags": [
+        "ai",
+        "research"
+      ]
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cu",
+      "title": "Salesforce Gives AI Agents Their Own Identity and a Shared Understanding of the Business",
+      "summary": "As companies deploy hundreds and eventually thousands of AI agents across different models and platforms, technology leaders need shared infrastructure that enables agents to understand their business and their customers, learn from every interaction, and securely get work done.",
+      "url": "https://www.salesforce.com/news/stories/agent-identity-business-context/",
+      "image": null,
+      "publishedAt": "Thu, 03 Dec 2026 13:00:00 +0000",
+      "source": "Salesforce News",
+      "category": "saas",
+      "tags": [
+        "crm",
+        "enterprise",
+        "ai"
+      ]
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cu",
+      "title": "Salesforce Expands AIforce to Power a New Generation of AI Applications",
+      "summary": "Salesforce enables AI-native innovators to build their own AIforce experiences using the Salesforce MCP Server and Headless Toolkit, opening new opportunities for customers, developers, and the partner ecosystem.",
+      "url": "https://www.salesforce.com/news/stories/aiforce-ecosystem-announcement/",
+      "image": null,
+      "publishedAt": "Thu, 03 Dec 2026 13:00:00 +0000",
+      "source": "Salesforce News",
+      "category": "saas",
+      "tags": [
+        "crm",
+        "enterprise",
+        "ai"
+      ]
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cu",
+      "title": "The First Agentic Holiday Season: How Shoppers and Brands Teamed Up with AI Agents to Drive Record Cyber Week",
+      "summary": "Key Takeaways This year’s Cyber Week kicked off the first-ever agentic holiday shopping season. Instead of browsing gift ideas, scrolling through site after site, and hunting around for promo codes, consumers this year turned to AI agents to help them find gifts and score deals. One in five shoppers started their Cyber Week journey inside […]",
+      "url": "https://www.salesforce.com/news/press-releases/2026/12/03/cyber-week-results-2026/",
+      "image": null,
+      "publishedAt": "Thu, 03 Dec 2026 13:00:00 +0000",
+      "source": "Salesforce News",
+      "category": "saas",
+      "tags": [
+        "crm",
+        "enterprise",
+        "ai"
+      ]
+    },
+    {
+      "id": "aHR0cHM6Ly90aGVz",
+      "title": "The Sequence Opinion - Issue #985: Do Agents Need a New Operating System?",
+      "summary": "A $4 billion quant fund's founder is about to ship a kernel for AI agents. He has the problem right. The open question is which floor of the building the answer lives on.",
+      "url": "https://thesequence.substack.com/p/the-sequence-opinion-issue-985-do",
+      "image": "https://substackcdn.com/image/fetch/$s_!CPzf!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fb8ca5b66-4b9e-41fc-801d-4fa8deca8ade_1280x720.jpeg",
+      "publishedAt": "Thu, 03 Dec 2026 12:01:40 GMT",
+      "source": "TheSequence",
+      "category": "general",
+      "tags": [
+        "ai",
+        "ml",
+        "research"
+      ]
+    },
+    {
+      "id": "aHR0cHM6Ly9vcGVu",
+      "title": "How we measure alignment",
+      "summary": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short.",
+      "url": "https://openai.com/index/how-we-measure-alignment",
+      "image": null,
+      "publishedAt": "Thu, 03 Dec 2026 12:00:00 GMT",
+      "source": "OpenAI Blog",
+      "category": "general",
+      "tags": [
+        "ai",
+        "research",
+        "models"
+      ]
+    },
+    {
+      "id": "aHR0cHM6Ly9zdHJh",
+      "title": "An Interview With AWS CEO Matt Garman About AWS’s Past and Future",
+      "summary": "An interview with AWS CEO Matt Garman about building AWS, and building AWS for AI.",
+      "url": "https://stratechery.com/2026/an-interview-with-aws-ceo-matt-garman-about-awss-past-and-future/",
+      "image": null,
+      "publishedAt": "Thu, 03 Dec 2026 11:00:00 +0000",
+      "source": "Stratechery",
+      "category": "thought-leadership",
+      "tags": [
+        "analysis",
+        "strategy",
+        "ai"
+      ]
+    },
+    {
+      "id": "aHR0cHM6Ly9vcGVu",
+      "title": "Pillsbury is rethinking access to its collective legal knowledge",
+      "summary": "Chief AI Officer Oz Benamram explains how AI could help lawyers draw on the firm’s prior work while keeping legal judgment in their hands.",
+      "url": "https://openai.com/business/customer-stories/pillsbury",
+      "image": null,
+      "publishedAt": "Thu, 03 Dec 2026 08:00:00 GMT",
+      "source": "OpenAI Blog",
+      "category": "general",
+      "tags": [
+        "ai",
+        "research",
+        "models"
+      ]
+    },
+    {
+      "id": "aHR0cHM6Ly9odWdn",
+      "title": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
+      "summary": "",
+      "url": "https://huggingface.co/blog/qvac/visionpsy2-blog",
+      "image": null,
+      "publishedAt": "Thu, 03 Dec 2026 05:01:31 GMT",
+      "source": "Hugging Face Blog",
+      "category": "general",
+      "tags": [
+        "ai",
+        "open-source",
+        "models"
+      ]
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cu",
+      "title": "ChatGPTforce: The AI you love. The CRM you trust.",
+      "summary": "",
+      "url": "https://www.salesforce.com/news/linked-content/chatgptforce-the-ai-you-love-the-crm-you-trust/",
+      "image": null,
+      "publishedAt": "Wed, 02 Dec 2026 21:27:40 +0000",
+      "source": "Salesforce News",
+      "category": "saas",
+      "tags": [
+        "crm",
+        "enterprise",
+        "ai"
+      ]
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cu",
+      "title": "How Agents Will Work with Salesforce, and What It Will Cost",
+      "summary": "In March at TDX, we announced our plan for MCP access to Salesforce and in July we launched our Headless 360 MCP server in beta, available to everyone. This delivered a new way for any AI agent to work directly with Salesforce. Since then we’ve listened. We’ve talked with customers, worked with developers and ISV […]",
+      "url": "https://www.salesforce.com/news/stories/agents-pricing-packaging-update/",
+      "image": null,
+      "publishedAt": "Wed, 02 Dec 2026 21:05:00 +0000",
+      "source": "Salesforce News",
+      "category": "saas",
+      "tags": [
+        "crm",
+        "enterprise",
+        "ai"
+      ]
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cu",
+      "title": "Salesforce and OpenAI Introduce ChatGPTforce, Bringing the Power of the #1 AI CRM into ChatGPT",
+      "summary": "The expanded partnership pairs ChatGPT’s hands-free voice and proactive AI agents with Salesforce’s trusted customer context and business workflows. Sales, marketing, and revenue operations teams can update records by voice and delegate work across ChatGPT and Slack, with existing Salesforce permissions and approvals built in. SAN FRANCISCO, December 2, 2026 — Salesforce (NYSE:CRM) and OpenAI […]",
+      "url": "https://www.salesforce.com/news/press-releases/2026/12/02/chatgptforce-announcement/",
+      "image": null,
+      "publishedAt": "Wed, 02 Dec 2026 21:05:00 +0000",
+      "source": "Salesforce News",
+      "category": "saas",
+      "tags": [
+        "crm",
+        "enterprise",
+        "ai"
+      ]
+    },
+    {
+      "id": "aHR0cHM6Ly9vcGVu",
+      "title": "The demand for frontier intelligence",
+      "summary": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.",
+      "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
+      "image": null,
+      "publishedAt": "Wed, 02 Dec 2026 20:00:00 GMT",
+      "source": "OpenAI Blog",
+      "category": "general",
+      "tags": [
+        "ai",
+        "research",
+        "models"
+      ]
+    },
+    {
+      "id": "aHR0cHM6Ly9vcGVu",
+      "title": "How Leave a Nest’s CIO caught an outdated slide with his dot",
+      "summary": "The day before a seminar, George Yoshida’s dot spotted an outdated slide. The CIO of Leave a Nest shares how his dot also helps him handle IT requests in Slack.",
+      "url": "https://openai.com/business/customer-stories/leave-a-nest",
+      "image": null,
+      "publishedAt": "Wed, 02 Dec 2026 20:00:00 GMT",
+      "source": "OpenAI Blog",
+      "category": "general",
+      "tags": [
+        "ai",
+        "research",
+        "models"
+      ]
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cu",
+      "title": "Xtensio for Claude and ChatGPT",
+      "summary": "Discussion | Link",
+      "url": "https://www.producthunt.com/products/xtensio",
+      "image": null,
+      "publishedAt": "2026-12-02T19:17:01.000Z",
+      "source": "Product Hunt AI",
+      "category": "saas",
+      "tags": [
+        "ai",
+        "products",
+        "launches"
+      ]
+    },
+    {
+      "id": "aHR0cHM6Ly9uZXdz",
+      "title": "How Ramp builds with AI",
+      "summary": "Ramp’s CTO and Head of Applied AI explain how the fintech built its own coding agent, automated code review, and turned internal AI tools into products.",
+      "url": "https://newsletter.pragmaticengineer.com/p/how-ramp-builds-with-ai",
+      "image": null,
+      "publishedAt": "Wed, 02 Dec 2026 16:56:36 GMT",
+      "source": "The Pragmatic Engineer",
+      "category": "saas",
+      "tags": [
+        "engineering",
+        "saas",
+        "ai"
+      ]
+    },
+    {
+      "id": "aHR0cHM6Ly9odWdn",
+      "title": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
+      "summary": "",
+      "url": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
+      "image": null,
+      "publishedAt": "Wed, 02 Dec 2026 15:06:47 GMT",
+      "source": "Hugging Face Blog",
+      "category": "general",
+      "tags": [
+        "ai",
+        "open-source",
+        "models"
+      ]
+    },
+    {
+      "id": "aHR0cHM6Ly90aGVz",
+      "title": "The Sequence Learning Loop - Issue #984: Last Week in AI: The AI Would Like Another Pass",
+      "summary": "GLM-5.4, Shirudo, and DeepMind’s quantum research show how much depends on what happens after the first attempt.",
+      "url": "https://thesequence.substack.com/p/the-sequence-learning-loop-issue-ec6",
+      "image": "https://substackcdn.com/image/fetch/$s_!gKii!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F97df30af-2a57-4f15-b5f0-dd96a9d26b21_1456x816.png",
+      "publishedAt": "Wed, 02 Dec 2026 12:02:20 GMT",
+      "source": "TheSequence",
+      "category": "general",
+      "tags": [
+        "ai",
+        "ml",
+        "research"
+      ]
+    },
+    {
+      "id": "aHR0cHM6Ly9zdHJh",
+      "title": "AWS re:Invent, Structural Security, Ergo",
+      "summary": "AWS' big annual announcement was strikingly coherent about how to effectively deliver agentic computing; even better, it came with a new open weights model.",
+      "url": "https://stratechery.com/2026/aws-reinvent-structural-security-containing-agents/",
+      "image": null,
+      "publishedAt": "Wed, 02 Dec 2026 11:00:00 +0000",
+      "source": "Stratechery",
+      "category": "thought-leadership",
+      "tags": [
+        "analysis",
+        "strategy",
+        "ai"
+      ]
+    },
+    {
+      "id": "aHR0cHM6Ly9tb3Vs",
+      "title": "When your kids cut snowflakes this December, teach them prime factorization",
+      "summary": "Comments",
+      "url": "https://moultano.wordpress.com/2026/05/01/cutting-snowflakes-and-prime-factorization/",
+      "image": null,
+      "publishedAt": "Wed, 02 Dec 2026 02:10:43 +0000",
+      "source": "Hacker News",
+      "category": "general",
+      "tags": [
+        "ai",
+        "industry",
+        "tech"
+      ]
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cu",
+      "title": "Cruise",
+      "summary": "Discussion | Link",
+      "url": "https://www.producthunt.com/products/cruise-2",
+      "image": null,
+      "publishedAt": "2026-12-02T01:21:03.000Z",
+      "source": "Product Hunt AI",
+      "category": "saas",
+      "tags": [
+        "ai",
+        "products",
+        "launches"
+      ]
+    },
+    {
+      "id": "aHR0cHM6Ly9naXRo",
+      "title": "Z86_PC – Full PC Platform and FPGA SoC for Z86",
+      "summary": "Comments",
+      "url": "https://github.com/nand2mario/z86_pc",
+      "image": null,
+      "publishedAt": "Wed, 02 Dec 2026 00:41:12 +0000",
+      "source": "Hacker News",
+      "category": "general",
+      "tags": [
+        "ai",
+        "industry",
+        "tech"
+      ]
+    },
+    {
+      "id": "aHR0cHM6Ly9odWdn",
+      "title": "Voice Code Bench joins the Open ASR Leaderboard",
+      "summary": "",
+      "url": "https://huggingface.co/blog/voice-code-bench",
+      "image": null,
+      "publishedAt": "Wed, 02 Dec 2026 00:00:00 GMT",
+      "source": "Hugging Face Blog",
+      "category": "general",
+      "tags": [
+        "ai",
+        "open-source",
+        "models"
+      ]
+    },
+    {
+      "id": "aHR0cHM6Ly9kZWVw",
+      "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
+      "summary": "",
+      "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
+      "image": null,
+      "publishedAt": "Tue, 01 Dec 2026 17:01:46 +0000",
+      "source": "Google DeepMind",
+      "category": "general",
+      "tags": [
+        "ai",
+        "research"
+      ]
+    },
+    {
+      "id": "aHR0cHM6Ly9kZWVw",
+      "title": "Accurate scientific data curation and citation verification with Google Antigravity",
+      "summary": "New Scientific Literature customizations to turn papers into datasets and verified manuscripts.",
+      "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
+      "image": null,
+      "publishedAt": "Tue, 01 Dec 2026 16:58:29 +0000",
+      "source": "Google DeepMind",
+      "category": "general",
+      "tags": [
+        "ai",
+        "research"
+      ]
+    },
+    {
+      "id": "aHR0cHM6Ly9uZXdz",
+      "title": "Inside Ramp's AI Transformation",
+      "summary": "Overview of seven key decisions that turned a finance company “AI-native” within two years. Could it be a blueprint for success in the AI era? Deepdive",
+      "url": "https://newsletter.pragmaticengineer.com/p/inside-ramps-ai-transformation",
+      "image": "https://substackcdn.com/image/fetch/$s_!pkPA!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc58eda10-fcf6-4831-b962-024934a09a03_1908x1004.png",
+      "publishedAt": "Tue, 01 Dec 2026 16:17:11 GMT",
+      "source": "The Pragmatic Engineer",
+      "category": "saas",
+      "tags": [
+        "engineering",
+        "saas",
+        "ai"
+      ]
+    },
+    {
+      "id": "aHR0cHM6Ly9odWdn",
+      "title": "Harness Engineering Through Configuration: What VAKRA Taught CUGA",
+      "summary": "",
+      "url": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
+      "image": null,
+      "publishedAt": "Tue, 01 Dec 2026 15:50:26 GMT",
+      "source": "Hugging Face Blog",
+      "category": "general",
+      "tags": [
+        "ai",
+        "open-source",
+        "models"
+      ]
+    },
+    {
+      "id": "aHR0cHM6Ly90aGVz",
+      "title": "The Sequence Knowledge - Issue #983: Learning RSI: The State and Future of Recursive Self Improvement",
+      "summary": "What AI can improve today and what would make those gains compound",
+      "url": "https://thesequence.substack.com/p/the-sequence-knowledge-issue-983",
+      "image": "https://substackcdn.com/image/fetch/$s_!WNTt!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F6728d235-bccb-42bc-9819-b6bd843c26c2_1456x816.png",
+      "publishedAt": "Tue, 01 Dec 2026 12:00:34 GMT",
+      "source": "TheSequence",
+      "category": "general",
+      "tags": [
+        "ai",
+        "ml",
+        "research"
+      ]
+    },
+    {
+      "id": "aHR0cHM6Ly9zdHJh",
+      "title": "Eero Enterprise, The AI Software Paradigm, The Middle Way of AI Software Disruption",
+      "summary": "AI software will be fundamentally different than human-written software; the real market opportunity for the frontier labs is in being the first to deliver it.",
+      "url": "https://stratechery.com/2026/eero-enterprise-the-ai-software-paradigm-the-middle-way-of-ai-software-disruption/",
+      "image": null,
+      "publishedAt": "Tue, 01 Dec 2026 11:00:00 +0000",
+      "source": "Stratechery",
+      "category": "thought-leadership",
+      "tags": [
+        "analysis",
+        "strategy",
+        "ai"
+      ]
+    },
+    {
+      "id": "aHR0cHM6Ly9odWdn",
+      "title": "State of Open Source on Hugging Face: Fall 2026",
+      "summary": "",
+      "url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
+      "image": null,
+      "publishedAt": "Mon, 30 Nov 2026 22:15:02 GMT",
+      "source": "Hugging Face Blog",
+      "category": "general",
+      "tags": [
+        "ai",
+        "open-source",
+        "models"
+      ]
+    },
+    {
+      "id": "aHR0cHM6Ly9hd3Mu",
+      "title": "Navigating EU AI Act requirements for LLM fine-tuning on Amazon SageMaker AI",
+      "summary": "In this post, we show you how to set up FLOPs tracking during LLM fine-tuning using the open source Fine-Tuning FLOPs Meter toolkit on Amazon SageMaker AI. You learn how to determine your compliance status with a single configuration flag and generate audit-ready documentation.",
+      "url": "https://aws.amazon.com/blogs/machine-learning/navigating-eu-ai-act-requirements-for-llm-fine-tuning-on-amazon-sagemaker-ai/",
+      "image": null,
+      "publishedAt": "Mon, 30 Nov 2026 18:55:54 +0000",
+      "source": "AWS Machine Learning",
+      "category": "saas",
+      "tags": [
+        "cloud",
+        "mlops",
+        "enterprise"
+      ]
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cu",
+      "title": "You Won’t Have Access to the AI Frontier for Much Longer",
+      "summary": "You really want to read this",
+      "url": "https://www.thealgorithmicbridge.com/p/you-wont-have-access-to-the-ai-frontier",
+      "image": "https://substackcdn.com/image/fetch/$s_!kHOd!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F6d7c4dc7-5753-4807-8005-69a4d619f7bb_3224x2127.jpeg",
+      "publishedAt": "Mon, 30 Nov 2026 17:05:09 GMT",
+      "source": "The Algorithmic Bridge",
+      "category": "thought-leadership",
+      "tags": [
+        "ai",
+        "analysis"
       ]
     },
     {
@@ -31,169 +1272,6 @@
       ]
     },
     {
-      "id": "aHR0cHM6Ly93d3cu",
-      "title": "The Download: AI’s prediction revolution and Starlink’s Iran controversy",
-      "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. AI learns from us. How can we learn from AI? In this excerpt from their new book, The Prediction Revolution: AI and the Future of Science, out December 3, AI reporter…",
-      "url": "https://www.technologyreview.com/2026/11/30/1150009/the-download-ai-prediction-revolution-starlink-iran/",
-      "image": null,
-      "publishedAt": "Mon, 30 Nov 2026 13:10:00 +0000",
-      "source": "MIT Technology Review",
-      "category": "general",
-      "tags": [
-        "ai",
-        "research"
-      ]
-    },
-    {
-      "id": "aHR0cHM6Ly9naC1z",
-      "title": "Show HN: gh-stats – one self-hostable SVG card for a GitHub profile README",
-      "summary": "Comments",
-      "url": "https://gh-stats.com/",
-      "image": null,
-      "publishedAt": "Mon, 30 Nov 2026 13:05:36 +0000",
-      "source": "Hacker News",
-      "category": "general",
-      "tags": [
-        "ai",
-        "industry",
-        "tech"
-      ]
-    },
-    {
-      "id": "aHR0cHM6Ly93ZWln",
-      "title": "I built an LLM where Gemini 4 wrote the initial weights as code (97% of bytes)",
-      "summary": "Comments",
-      "url": "https://weights-as-code.pages.dev/",
-      "image": null,
-      "publishedAt": "Mon, 30 Nov 2026 13:00:19 +0000",
-      "source": "Hacker News",
-      "category": "general",
-      "tags": [
-        "ai",
-        "industry",
-        "tech"
-      ]
-    },
-    {
-      "id": "aHR0cHM6Ly93d3cu",
-      "title": "Greater Zurich: A frontier lab for physical AI",
-      "summary": "Zurich-based startup Enact Intelligence recently closed a $30 million pre-seed round backed by AI pioneer Yann LeCun, Mistral CEO Arthur Mensch, and Hugging Face co-founder Thomas Wolf. Their bet is giving robots a sense of touch. A robot can recognize a drinking glass in a split second, but knowing how to grip it firmly without…",
-      "url": "https://www.technologyreview.com/2026/11/30/1148915/greater-zurich-a-frontier-lab-for-physical-ai/",
-      "image": null,
-      "publishedAt": "Mon, 30 Nov 2026 13:00:00 +0000",
-      "source": "MIT Technology Review",
-      "category": "general",
-      "tags": [
-        "ai",
-        "research"
-      ]
-    },
-    {
-      "id": "aHR0cHM6Ly93d3cu",
-      "title": "Salesforce and AWS Bring Trusted Business Context to the AI tools Where Teams Work",
-      "summary": "New integrations bring Salesforce capabilities into AWS Quick and AWS agents into Slack, helping teams access data and take action without switching applications.",
-      "url": "https://www.salesforce.com/news/stories/salesforce-aws-trusted-business-context-for-ai/",
-      "image": null,
-      "publishedAt": "Mon, 30 Nov 2026 13:00:00 +0000",
-      "source": "Salesforce News",
-      "category": "saas",
-      "tags": [
-        "crm",
-        "enterprise",
-        "ai"
-      ]
-    },
-    {
-      "id": "aHR0cHM6Ly93d3cu",
-      "title": "Informatica from Salesforce Expands Collaboration with AWS to Accelerate Enterprise AI Workflows",
-      "summary": "New innovations embed headless data governance, automated pipelines, and trusted enterprise context directly into Amazon Bedrock AgentCore, AWS Quick, and Kiro",
-      "url": "https://www.salesforce.com/news/stories/informatica-aws-enterprise-ai-workflows/",
-      "image": null,
-      "publishedAt": "Mon, 30 Nov 2026 13:00:00 +0000",
-      "source": "Salesforce News",
-      "category": "saas",
-      "tags": [
-        "crm",
-        "enterprise",
-        "ai"
-      ]
-    },
-    {
-      "id": "aHR0cHM6Ly9uY2Fz",
-      "title": "AlexNot, a pure-symbolic ARC-AGI solver on par with last year's Top 3 winners",
-      "summary": "Comments",
-      "url": "https://ncase.me/alexnot-paper/AlexNot2026.pdf",
-      "image": null,
-      "publishedAt": "Mon, 30 Nov 2026 12:41:57 +0000",
-      "source": "Hacker News",
-      "category": "general",
-      "tags": [
-        "ai",
-        "industry",
-        "tech"
-      ]
-    },
-    {
-      "id": "aHR0cHM6Ly9naXRo",
-      "title": "Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs",
-      "summary": "Comments",
-      "url": "https://github.com/QuixiAI/nvdriver",
-      "image": null,
-      "publishedAt": "Mon, 30 Nov 2026 12:24:47 +0000",
-      "source": "Hacker News",
-      "category": "general",
-      "tags": [
-        "ai",
-        "industry",
-        "tech"
-      ]
-    },
-    {
-      "id": "aHR0cHM6Ly9ydGZl",
-      "title": "Roc version 0.1.0, eight years in the making",
-      "summary": "Comments",
-      "url": "https://rtfeldman.com/roc-0.1.0",
-      "image": null,
-      "publishedAt": "Mon, 30 Nov 2026 12:15:41 +0000",
-      "source": "Hacker News",
-      "category": "general",
-      "tags": [
-        "ai",
-        "industry",
-        "tech"
-      ]
-    },
-    {
-      "id": "aHR0cHM6Ly93d3cu",
-      "title": "People report Claude sabotages any ML-related projects/tasks",
-      "summary": "Comments",
-      "url": "https://www.reddit.com/r/ClaudeCode/comments/1y73h5x/claude_isnt_just_refusing_ml_work_anymore_people/",
-      "image": null,
-      "publishedAt": "Mon, 30 Nov 2026 12:09:28 +0000",
-      "source": "Hacker News",
-      "category": "general",
-      "tags": [
-        "ai",
-        "industry",
-        "tech"
-      ]
-    },
-    {
-      "id": "aHR0cHM6Ly9odWdn",
-      "title": "Edge AI in wonderland",
-      "summary": "",
-      "url": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland",
-      "image": null,
-      "publishedAt": "Mon, 30 Nov 2026 11:16:32 GMT",
-      "source": "Hugging Face Blog",
-      "category": "general",
-      "tags": [
-        "ai",
-        "open-source",
-        "models"
-      ]
-    },
-    {
       "id": "aHR0cHM6Ly9zdHJh",
       "title": "Agentic Commerce and Cart Construction",
       "summary": "Agentic commerce is misunderstood: the purchase isn't the point; having a partner who solves problems — and constructs carts — is the future, and Meta's big opportunity.",
@@ -205,153 +1283,6 @@
       "tags": [
         "analysis",
         "strategy",
-        "ai"
-      ]
-    },
-    {
-      "id": "aHR0cHM6Ly93d3cu",
-      "title": "AI learns from us. How can we learn from AI?",
-      "summary": "“Is data failing us?” That was the question AI reporter Grace Huckins set out to answer in their award-winning book proposal, which explored how AI was fundamentally changing science. The resulting book, The Prediction Revolution: AI and the Future of Science is coming out on December 3 in the US. In this excerpt, Huckins explores…",
-      "url": "https://www.technologyreview.com/2026/11/30/1149877/ai-learns-from-us-how-can-we-learn-from-ai/",
-      "image": null,
-      "publishedAt": "Mon, 30 Nov 2026 10:00:00 +0000",
-      "source": "MIT Technology Review",
-      "category": "general",
-      "tags": [
-        "ai",
-        "research"
-      ]
-    },
-    {
-      "id": "aHR0cHM6Ly9uZXdz",
-      "title": "Ask HN: Apple suspended my dev account 69 days ago and no human will respond",
-      "summary": "Comments",
-      "url": "https://news.ycombinator.com/item?id=50697631",
-      "image": null,
-      "publishedAt": "Mon, 30 Nov 2026 09:28:41 +0000",
-      "source": "Hacker News",
-      "category": "general",
-      "tags": [
-        "ai",
-        "industry",
-        "tech"
-      ]
-    },
-    {
-      "id": "aHR0cHM6Ly93d3cu",
-      "title": "Parallel AI for Google Ads",
-      "summary": "Discussion | Link",
-      "url": "https://www.producthunt.com/products/parallel-4",
-      "image": null,
-      "publishedAt": "2026-11-30T02:55:07.000Z",
-      "source": "Product Hunt AI",
-      "category": "saas",
-      "tags": [
-        "ai",
-        "products",
-        "launches"
-      ]
-    },
-    {
-      "id": "aHR0cHM6Ly92ZW50",
-      "title": "AI teams need to prove their privacy protections still work as models and permissions change",
-      "summary": "VentureBeat's VB Pulse surveys repeatedly find that roughly 42% to 52% of enterprises running pre-deployment evaluations have shipped an AI agent or LLM feature over the past 12 months that passed internal tests and later failed in production. Read more",
-      "url": "https://venturebeat.com/orchestration/ai-teams-need-to-prove-their-privacy-protections-still-work-as-models-and-permissions-change",
-      "image": "https://images.ctfassets.net/jdtwqhzvc2n1/7epu7svPYW43mu0vSBFbYB/3ec96d2b3f249900382838ac018515cd/u7277289442_AI_teams_need_to_prove_their_privacy_protections__36ae1751-8992-449a-ac21-abfab7f189ec_1.png?w=1200&q=80",
-      "publishedAt": "Mon, 30 Nov 2026 01:00:00 GMT",
-      "source": "VentureBeat AI",
-      "category": "general",
-      "tags": [
-        "ai",
-        "enterprise"
-      ]
-    },
-    {
-      "id": "aHR0cHM6Ly92ZW50",
-      "title": "How to cut the cost of running AI agents by reserving frontier models for tasks that require judgment",
-      "summary": "Most of what a production agent pays for is reading. Each step of an agent loop re-sends the system prompt, the tool definitions, the conversation so far, and whatever the last tool returned. The decision that step exists to make is a small part of that bill. Read more",
-      "url": "https://venturebeat.com/orchestration/how-to-cut-the-cost-of-running-ai-agents-by-reserving-frontier-models-for-tasks-that-require-judgment",
-      "image": "https://images.ctfassets.net/jdtwqhzvc2n1/4ARHyP57uUFIFwxvoDPhHj/f564b1880f6785c4c5c2c945f7f6a8e5/u7277289442_AI_agents_sit_in_different_offices_in_a_large_off_5dfba9eb-b350-473c-9471-4f4522accbf1_2.png?w=1200&q=80",
-      "publishedAt": "Sun, 29 Nov 2026 22:00:00 GMT",
-      "source": "VentureBeat AI",
-      "category": "general",
-      "tags": [
-        "ai",
-        "enterprise"
-      ]
-    },
-    {
-      "id": "aHR0cHM6Ly93d3cu",
-      "title": "Jason's Takes on This Week's 20VC: Agents Are the New Buyer, 2021 Marks Are Worth 2x ...",
-      "summary": "The Pricing Firm B2B + AI Companies Call When Per-Seat Stops Working · A Great Year With Our 20+ AI Agents — But a Rough Week · Jason Lemkin.",
-      "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.saastr.com/jasons-takes-on-this-weeks-20vc-agents-are-the-new-buyer-2021-marks-are-worth-2x-and-seed-startups-cant-pay-600k-engineers/&ct=ga&cd=CAIyGjM4OTY0Y2JmNmI1NzkwMjc6Y29tOmVuOlVT&usg=AOvVaw2cidgIyRolTCfREJ4K4zIV",
-      "image": null,
-      "publishedAt": "2026-11-29T21:14:10.000Z",
-      "source": "Jason Lemkin",
-      "category": "thought-leadership",
-      "tags": [
-        "voices",
-        "saas",
-        "ai"
-      ]
-    },
-    {
-      "id": "aHR0cHM6Ly93d3cu",
-      "title": "nullfar",
-      "summary": "Discussion | Link",
-      "url": "https://www.producthunt.com/products/nullfar",
-      "image": null,
-      "publishedAt": "2026-11-29T19:52:08.000Z",
-      "source": "Product Hunt AI",
-      "category": "saas",
-      "tags": [
-        "ai",
-        "products",
-        "launches"
-      ]
-    },
-    {
-      "id": "aHR0cHM6Ly93d3cu",
-      "title": "not24get.me",
-      "summary": "Discussion | Link",
-      "url": "https://www.producthunt.com/products/not24get",
-      "image": null,
-      "publishedAt": "2026-11-29T19:26:07.000Z",
-      "source": "Product Hunt AI",
-      "category": "saas",
-      "tags": [
-        "ai",
-        "products",
-        "launches"
-      ]
-    },
-    {
-      "id": "aHR0cHM6Ly93d3cu",
-      "title": "Microsoft CEO Satya Nadella Says Jensen Huang Is a Unique Talent, but Founders Are 'Not Gods'",
-      "summary": "His recent essay, \"The Reverse Information Paradox,\" outlines a new direction for enterprise AI adoption. ... Satya Nadella: Whose Promises About AI ...",
-      "url": "https://www.google.com/url?rct=j&sa=t&url=https://247wallst.com/investing/2026/11/29/microsoft-ceo-satya-nadella-says-jensen-huang-is-a-unique-talent-but-founders-are-not-gods/%3Ftpid%3D1718389%26tv%3Dlink%26tc%3Din_content&ct=ga&cd=CAIyGmQwOGJmNDUyMjVmZmY0ZjA6Y29tOmVuOlVT&usg=AOvVaw1fIzb8DGC0nI5WssFbCrt-",
-      "image": null,
-      "publishedAt": "2026-11-29T16:59:04.000Z",
-      "source": "Satya Nadella",
-      "category": "thought-leadership",
-      "tags": [
-        "voices",
-        "enterprise",
-        "ai"
-      ]
-    },
-    {
-      "id": "aHR0cHM6Ly93d3cu",
-      "title": "OpenRouter Data: AI Token Usage Surges 44-Fold in 2026 While Spending Stalls Since October",
-      "summary": "... Satya Nadella invoked Jevons' paradox to argue that cheaper AI would accelerate adoption. ... AI-native startups and their enterprise customers?",
-      "url": "https://www.google.com/url?rct=j&sa=t&url=https://finance.biggo.com/news/adda1e55-fef0-4708-8876-6772a69306f6&ct=ga&cd=CAIyGmQwOGJmNDUyMjVmZmY0ZjA6Y29tOmVuOlVT&usg=AOvVaw1J8vU-sVGPmk9-h8FkXZc_",
-      "image": null,
-      "publishedAt": "2026-11-29T16:36:47.000Z",
-      "source": "Satya Nadella",
-      "category": "thought-leadership",
-      "tags": [
-        "voices",
-        "enterprise",
         "ai"
       ]
     },
@@ -371,79 +1302,6 @@
       ]
     },
     {
-      "id": "aHR0cHM6Ly93d3cu",
-      "title": "Musk, Hassabis Back a 'Hall Monitor' AI for AI Swarms - FourWeekMBA",
-      "summary": "... AI newsBox CEO Aaron Levie and a16z's Martin Casado on Why Agent Swarms Break Enterprise Access Control · Dwarkesh Patel's 'Rise and Fall of Agent ...",
-      "url": "https://www.google.com/url?rct=j&sa=t&url=https://fourweekmba.com/ai-musk-hassabis-back-a-hall-monitor-ai-for-ai-swarms/&ct=ga&cd=CAIyGmE5NzNkYmQwNmVhMDllOWQ6Y29tOmVuOlVT&usg=AOvVaw0XDL_uD48pTwOeT6n5UMGK",
-      "image": null,
-      "publishedAt": "2026-11-28T23:06:37.000Z",
-      "source": "Martin Casado",
-      "category": "thought-leadership",
-      "tags": [
-        "voices",
-        "venture",
-        "ai"
-      ]
-    },
-    {
-      "id": "aHR0cHM6Ly9hcmVz",
-      "title": "Zen of Palm (2003) [pdf]",
-      "summary": "Comments",
-      "url": "https://aresluna.org/ui-style-guides/Palm%20OS/Zen%20of%20Palm%20(2003).pdf",
-      "image": null,
-      "publishedAt": "Sat, 28 Nov 2026 20:57:03 +0000",
-      "source": "Hacker News",
-      "category": "general",
-      "tags": [
-        "ai",
-        "industry",
-        "tech"
-      ]
-    },
-    {
-      "id": "aHR0cHM6Ly92ZW50",
-      "title": "AI is collapsing centuries of math and science research into days — is The Singularity upon us?",
-      "summary": "For most of human history, a landmark mathematical conjecture fell perhaps once a decade, usually after a lone scholar spent years pacing a quiet office, filling chalkboards with dead ends. Read more",
-      "url": "https://venturebeat.com/technology/ai-is-collapsing-centuries-of-math-and-science-research-into-days-is-the-singularity-upon-us",
-      "image": "https://images.ctfassets.net/jdtwqhzvc2n1/4CYFT3kd4n55iOWg0CCja4/427c62a9cbf680f0aaf0ffed97097367/Carl_Franzen_long_shot_high_angle_cinematic_35mm_crtv_recording_bc72f26a-6214-4e7e-9b93-325ae7ab74f0__1_.png?w=1200&q=80",
-      "publishedAt": "Fri, 27 Nov 2026 19:16:10 GMT",
-      "source": "VentureBeat AI",
-      "category": "general",
-      "tags": [
-        "ai",
-        "enterprise"
-      ]
-    },
-    {
-      "id": "aHR0cHM6Ly93d3cu",
-      "title": "Trophy 2.0",
-      "summary": "Discussion | Link",
-      "url": "https://www.producthunt.com/products/trophy-1-0",
-      "image": null,
-      "publishedAt": "2026-11-27T13:32:35.000Z",
-      "source": "Product Hunt AI",
-      "category": "saas",
-      "tags": [
-        "ai",
-        "products",
-        "launches"
-      ]
-    },
-    {
-      "id": "aHR0cHM6Ly93d3cu",
-      "title": "The Download: Innovators Under 35 nominations are open, and a bionic window into the mind",
-      "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. Our 2027 Innovators Under 35 competition is now open Every year, MIT Technology Review honors 35 of the world’s brightest young scientists, entrepreneurs, and inventors in our Innovators Under 35 list.…",
-      "url": "https://www.technologyreview.com/2026/11/27/1149960/the-download-the-download-innovators-under-35-nominations-bionic-hand/",
-      "image": null,
-      "publishedAt": "Fri, 27 Nov 2026 13:00:00 +0000",
-      "source": "MIT Technology Review",
-      "category": "general",
-      "tags": [
-        "ai",
-        "research"
-      ]
-    },
-    {
       "id": "aHR0cHM6Ly90aGVz",
       "title": "The Sequence Robotics - Issue #981: How NVIDIA Isaac Turns Practice Into Robot Skills",
       "summary": "A tour of the virtual worlds, learned policies, and control loops behind physical AI",
@@ -455,78 +1313,6 @@
       "tags": [
         "ai",
         "ml",
-        "research"
-      ]
-    },
-    {
-      "id": "aHR0cHM6Ly93d3cu",
-      "title": "Our 2027 Innovators Under 35 competition is now open",
-      "summary": "Every year, the editors at MIT Technology Review select 35 of the world’s top young scientists, entrepreneurs, and inventors to honor as our newest class of Innovators Under 35. And starting today, our 2027 competition is officially open for nominations. We’re on the hunt for researchers and founders who are engineering solutions to some of…",
-      "url": "https://www.technologyreview.com/2026/11/27/1149857/2027-innovators-under-35-competition-nominate/",
-      "image": null,
-      "publishedAt": "Fri, 27 Nov 2026 10:48:47 +0000",
-      "source": "MIT Technology Review",
-      "category": "general",
-      "tags": [
-        "ai",
-        "research"
-      ]
-    },
-    {
-      "id": "aHR0cHM6Ly93d3cu",
-      "title": "How cutting-edge prosthetics can help probe the human mind",
-      "summary": "Over the last few weeks, I’ve been talking to Alexander (Avi) Davidson. There are a lot of remarkable things about Avi. He sustained a horrific injury as a teenager, which left him paralyzed and without a left hand. Today, he uses his own experience to guide his practice as a trauma therapist. He’s also taking…",
-      "url": "https://www.technologyreview.com/2026/11/27/1149946/cutting-edge-prosthetics-allow-researchers-to-probe-the-human-mind/",
-      "image": null,
-      "publishedAt": "Fri, 27 Nov 2026 10:00:00 +0000",
-      "source": "MIT Technology Review",
-      "category": "general",
-      "tags": [
-        "ai",
-        "research"
-      ]
-    },
-    {
-      "id": "aHR0cHM6Ly9odWdn",
-      "title": "Taking Trainium3 to the Track: Generating Videos with LTX-2.5",
-      "summary": "",
-      "url": "https://huggingface.co/blog/video-trainium3",
-      "image": null,
-      "publishedAt": "Fri, 27 Nov 2026 00:00:00 GMT",
-      "source": "Hugging Face Blog",
-      "category": "general",
-      "tags": [
-        "ai",
-        "open-source",
-        "models"
-      ]
-    },
-    {
-      "id": "aHR0cHM6Ly93d3cu",
-      "title": "AdCtrl",
-      "summary": "Discussion | Link",
-      "url": "https://www.producthunt.com/products/adctrl",
-      "image": null,
-      "publishedAt": "2026-11-26T21:49:54.000Z",
-      "source": "Product Hunt AI",
-      "category": "saas",
-      "tags": [
-        "ai",
-        "products",
-        "launches"
-      ]
-    },
-    {
-      "id": "aHR0cHM6Ly93d3cu",
-      "title": "The Download: Better bionic hands and AI’s natural-gas boom",
-      "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. The next generation of bionic hands is here—and they can feel Avi Davidson lost his left hand as a teenager. Since then, he’s cycled through a few prosthetics. But his latest…",
-      "url": "https://www.technologyreview.com/2026/11/26/1149934/the-download-better-bionic-hands-ai-natural-gas-boom/",
-      "image": null,
-      "publishedAt": "Thu, 26 Nov 2026 13:10:00 +0000",
-      "source": "MIT Technology Review",
-      "category": "general",
-      "tags": [
-        "ai",
         "research"
       ]
     },
@@ -543,94 +1329,6 @@
         "ai",
         "ml",
         "research"
-      ]
-    },
-    {
-      "id": "aHR0cHM6Ly9odWdn",
-      "title": "Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon",
-      "summary": "",
-      "url": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench",
-      "image": null,
-      "publishedAt": "Thu, 26 Nov 2026 11:37:17 GMT",
-      "source": "Hugging Face Blog",
-      "category": "general",
-      "tags": [
-        "ai",
-        "open-source",
-        "models"
-      ]
-    },
-    {
-      "id": "aHR0cHM6Ly93d3cu",
-      "title": "The next generation of bionic hands is here—and they can feel",
-      "summary": "Avi Davidson lost his left hand as a teenager. Since then, he’s cycled through a few prosthetics. But his latest is different—it’s wired up to nerves in the upper part of his forearm and allows him to feel pressure. For the first time in years, he can use his left limb to handle delicate objects…",
-      "url": "https://www.technologyreview.com/2026/11/26/1149923/the-next-generation-of-bionic-hands-is-here-and-they-can-feel/",
-      "image": null,
-      "publishedAt": "Thu, 26 Nov 2026 09:59:00 +0000",
-      "source": "MIT Technology Review",
-      "category": "general",
-      "tags": [
-        "ai",
-        "research"
-      ]
-    },
-    {
-      "id": "aHR0cHM6Ly9odWdn",
-      "title": "Swarms, Flocks, Gangs: How to build, train, and evaluate multi-agent systems",
-      "summary": "",
-      "url": "https://huggingface.co/blog/training-swarms",
-      "image": null,
-      "publishedAt": "Thu, 26 Nov 2026 00:00:00 GMT",
-      "source": "Hugging Face Blog",
-      "category": "general",
-      "tags": [
-        "ai",
-        "open-source",
-        "models"
-      ]
-    },
-    {
-      "id": "aHR0cHM6Ly92ZW50",
-      "title": "MCP servers can now deliver AI agent skills, changing what companies approve when they connect one",
-      "summary": "Anthropic is adding support for Skills over MCP in Claude and Claude Code in public beta, two years after introducing the Model Context Protocol (MCP). Read more",
-      "url": "https://venturebeat.com/technology/mcp-servers-can-now-deliver-ai-agent-skills-changing-what-companies-approve-when-they-connect-one",
-      "image": "https://images.ctfassets.net/jdtwqhzvc2n1/1Z1k5LIXx1D8R3FBe4wwMK/cb26e88f59ffb7886bb541a9b389d4d0/mcp-skills-smk1.png?w=1200&q=80",
-      "publishedAt": "Wed, 25 Nov 2026 23:04:19 GMT",
-      "source": "VentureBeat AI",
-      "category": "general",
-      "tags": [
-        "ai",
-        "enterprise"
-      ]
-    },
-    {
-      "id": "aHR0cHM6Ly93d3cu",
-      "title": "fastn",
-      "summary": "Discussion | Link",
-      "url": "https://www.producthunt.com/products/fastn-ai",
-      "image": null,
-      "publishedAt": "2026-11-25T22:27:36.000Z",
-      "source": "Product Hunt AI",
-      "category": "saas",
-      "tags": [
-        "ai",
-        "products",
-        "launches"
-      ]
-    },
-    {
-      "id": "aHR0cHM6Ly9odWdn",
-      "title": "Where scientists draw the line on AI agents",
-      "summary": "",
-      "url": "https://huggingface.co/blog/allenai/where-scientists-draw-the-line-on-ai-agents",
-      "image": null,
-      "publishedAt": "Wed, 25 Nov 2026 18:52:55 GMT",
-      "source": "Hugging Face Blog",
-      "category": "general",
-      "tags": [
-        "ai",
-        "open-source",
-        "models"
       ]
     },
     {
@@ -663,20 +1361,6 @@
       ]
     },
     {
-      "id": "aHR0cHM6Ly92ZW50",
-      "title": "Can you give AI agents live data without rebuilding your data stack?",
-      "summary": "Presented by EnterpriseDB Read more",
-      "url": "https://venturebeat.com/data/can-you-give-ai-agents-live-data-without-rebuilding-your-data-stack",
-      "image": "https://images.ctfassets.net/jdtwqhzvc2n1/5mJS1X98bn0Ac3ogL4V0G0/f40379c1eb94b4a36c2cc816b1307a8e/Gemini_Generated_Image_z9wap0z9wap0z9wa.jpeg?w=1200&q=80",
-      "publishedAt": "Wed, 25 Nov 2026 15:00:00 GMT",
-      "source": "VentureBeat AI",
-      "category": "general",
-      "tags": [
-        "ai",
-        "enterprise"
-      ]
-    },
-    {
       "id": "aHR0cHM6Ly90aGVz",
       "title": "The Sequence Learning Loop - Issue #979: Last Week in AI: The Agents Are Learning the Job",
       "summary": "Perplexity and Meta explore how AI systems turn collaboration and experience into better work",
@@ -689,64 +1373,6 @@
         "ai",
         "ml",
         "research"
-      ]
-    },
-    {
-      "id": "aHR0cHM6Ly9odWdn",
-      "title": "An Indic Voice Agent with CUGA",
-      "summary": "",
-      "url": "https://huggingface.co/blog/ibm-research/an-indic-voice-agent-with-cuga",
-      "image": null,
-      "publishedAt": "Wed, 25 Nov 2026 10:22:09 GMT",
-      "source": "Hugging Face Blog",
-      "category": "general",
-      "tags": [
-        "ai",
-        "open-source",
-        "models"
-      ]
-    },
-    {
-      "id": "aHR0cHM6Ly9odWdn",
-      "title": "Hill-climbing Inkling 2 Mini inference on one RTX PRO 6000",
-      "summary": "",
-      "url": "https://huggingface.co/blog/inkling-2-mini-inference-hillclimb",
-      "image": null,
-      "publishedAt": "Wed, 25 Nov 2026 00:00:00 GMT",
-      "source": "Hugging Face Blog",
-      "category": "general",
-      "tags": [
-        "ai",
-        "open-source",
-        "models"
-      ]
-    },
-    {
-      "id": "aHR0cHM6Ly92ZW50",
-      "title": "CrowdStrike’s Zscaler deal aims to give security teams a single kill switch for rogue AI agents",
-      "summary": "CrowdStrike's AI kill switch can cut off access to AI models at the AI gateway today. The company agreed on Monday to acquire Zscaler in an all-stock deal valued at about $43.9 billion, and it plans to take that kill switch onto the network, where AI agents travel between the device and the cloud. Read more",
-      "url": "https://venturebeat.com/security/crowdstrikes-zscaler-deal-aims-to-give-security-teams-a-single-kill-switch-for-rogue-ai-agents",
-      "image": "https://images.ctfassets.net/jdtwqhzvc2n1/7zAlfclDW20nxFgDKhaKaU/0a7ac9c673941e3f9d5dc8649670c201/final_hero.png?w=1200&q=80",
-      "publishedAt": "Tue, 24 Nov 2026 20:41:33 GMT",
-      "source": "VentureBeat AI",
-      "category": "general",
-      "tags": [
-        "ai",
-        "enterprise"
-      ]
-    },
-    {
-      "id": "aHR0cHM6Ly92ZW50",
-      "title": "Nearly half of surveyed engineers and leaders say the AI agents that write their code also review it",
-      "summary": "As AI coding tools generate more code, review has become a constraint on how fast that code ships. But only 26% of respondents to a new survey say they are very confident they understand AI-generated changes as thoroughly as human-written ones. Read more",
-      "url": "https://venturebeat.com/technology/nearly-half-of-surveyed-engineers-and-leaders-say-the-ai-agents-that-write-their-code-also-review-it",
-      "image": "https://images.ctfassets.net/jdtwqhzvc2n1/5HFpimSuSdtEpvOM77DJDh/168ebefed6f05cc8295543f67bf0c7e0/ai_code-request-smk1.jpeg?w=1200&q=80",
-      "publishedAt": "Tue, 24 Nov 2026 20:01:17 GMT",
-      "source": "VentureBeat AI",
-      "category": "general",
-      "tags": [
-        "ai",
-        "enterprise"
       ]
     },
     {
@@ -776,51 +1402,6 @@
       "tags": [
         "ai",
         "research"
-      ]
-    },
-    {
-      "id": "aHR0cHM6Ly9vcGVu",
-      "title": "GPT-6 models demonstrate intrinsic protein-design capabilities",
-      "summary": "GPT-6 models design protein structures and sequences using reasoning and code. Lab tests found evidence of binding across five targets.",
-      "url": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
-      "image": null,
-      "publishedAt": "Tue, 24 Nov 2026 13:00:00 GMT",
-      "source": "OpenAI Blog",
-      "category": "general",
-      "tags": [
-        "ai",
-        "research",
-        "models"
-      ]
-    },
-    {
-      "id": "aHR0cHM6Ly90aGVz",
-      "title": "The Sequence Knowledge - Issue #978: Learning RSI: AI Agents That Improve Their Own Improvement Process",
-      "summary": "How recursive learning moves from fixing mistakes to redesigning the machinery that fixes them",
-      "url": "https://thesequence.substack.com/p/the-sequence-knowledge-issue-978",
-      "image": "https://substackcdn.com/image/fetch/$s_!AsZl!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fdd49fcb6-5f3e-4ddb-a3e6-b6a3d5f1a1ed_1672x941.jpeg",
-      "publishedAt": "Tue, 24 Nov 2026 12:04:21 GMT",
-      "source": "TheSequence",
-      "category": "general",
-      "tags": [
-        "ai",
-        "ml",
-        "research"
-      ]
-    },
-    {
-      "id": "aHR0cHM6Ly9vcGVu",
-      "title": "Searching for distant planets with Astra",
-      "summary": "See how two amateur astronomers used Codex and Astra to find potential exoplanets in public data from NASA’s Kepler and TESS space telescopes.",
-      "url": "https://openai.com/index/searching-for-distant-planets-with-astra",
-      "image": null,
-      "publishedAt": "Tue, 24 Nov 2026 11:00:00 GMT",
-      "source": "OpenAI Blog",
-      "category": "general",
-      "tags": [
-        "ai",
-        "research",
-        "models"
       ]
     },
     {
@@ -854,66 +1435,6 @@
       ]
     },
     {
-      "id": "aHR0cHM6Ly9vcGVu",
-      "title": "How Intentful uses dots to make more time for growth",
-      "summary": "Marina Petrova’s dot Aria helps research websites and build proposals, while proactively flagging messages and resolving issues.",
-      "url": "https://openai.com/business/customer-stories/intentful-dots",
-      "image": null,
-      "publishedAt": "Tue, 24 Nov 2026 00:00:00 GMT",
-      "source": "OpenAI Blog",
-      "category": "general",
-      "tags": [
-        "ai",
-        "research",
-        "models"
-      ]
-    },
-    {
-      "id": "aHR0cHM6Ly9vcGVu",
-      "title": "How iFood scales coding agents across 15,000 repositories",
-      "summary": "",
-      "url": "https://openai.com/business/customer-stories/ifood",
-      "image": null,
-      "publishedAt": "Tue, 24 Nov 2026 00:00:00 GMT",
-      "source": "OpenAI Blog",
-      "category": "general",
-      "tags": [
-        "ai",
-        "research",
-        "models"
-      ]
-    },
-    {
-      "id": "aHR0cHM6Ly9vcGVu",
-      "title": "Clay helps sales teams win with Codex and ChatGPT",
-      "summary": "ChatGPT and Codex integrations help Clay’s users research deals and turn data into go-to-market plays, with GPT-6 models handling the reasoning.",
-      "url": "https://openai.com/business/customer-stories/clay-plugins-openai",
-      "image": null,
-      "publishedAt": "Tue, 24 Nov 2026 00:00:00 GMT",
-      "source": "OpenAI Blog",
-      "category": "general",
-      "tags": [
-        "ai",
-        "research",
-        "models"
-      ]
-    },
-    {
-      "id": "aHR0cHM6Ly9vcGVu",
-      "title": "OpenAI and Cisco introduce Shirudo",
-      "summary": "OpenAI and Cisco introduce Shirudo, an open-source runtime for Linux. It helps teams protect running systems while they roll out patches.",
-      "url": "https://openai.com/index/introducing-shirudo",
-      "image": null,
-      "publishedAt": "Mon, 23 Nov 2026 21:20:00 GMT",
-      "source": "OpenAI Blog",
-      "category": "general",
-      "tags": [
-        "ai",
-        "research",
-        "models"
-      ]
-    },
-    {
       "id": "aHR0cHM6Ly93d3cu",
       "title": "Management consulting is not a thin wrapper on intelligence",
       "summary": "Consulting as a test case for AI's impact on knowledge work",
@@ -926,21 +1447,6 @@
         "ai",
         "critical",
         "research"
-      ]
-    },
-    {
-      "id": "aHR0cHM6Ly93d3cu",
-      "title": "AEOsome",
-      "summary": "Discussion | Link",
-      "url": "https://www.producthunt.com/products/aeosome",
-      "image": null,
-      "publishedAt": "2026-11-23T18:08:21.000Z",
-      "source": "Product Hunt AI",
-      "category": "saas",
-      "tags": [
-        "ai",
-        "products",
-        "launches"
       ]
     },
     {
@@ -970,66 +1476,6 @@
         "ai",
         "research",
         "analysis"
-      ]
-    },
-    {
-      "id": "aHR0cHM6Ly9zdHJh",
-      "title": "Amazon Earnings, The Chip Question, About Agents",
-      "summary": "Amazon makes the case they are not like other compute providers, even as they signal the willingness to give up margin to serve the frontier.",
-      "url": "https://stratechery.com/2026/amazon-earnings-the-chip-question-about-agents/",
-      "image": null,
-      "publishedAt": "Mon, 23 Nov 2026 11:00:00 +0000",
-      "source": "Stratechery",
-      "category": "thought-leadership",
-      "tags": [
-        "analysis",
-        "strategy",
-        "ai"
-      ]
-    },
-    {
-      "id": "aHR0cHM6Ly9vcGVu",
-      "title": "Connected intelligence for in-house legal",
-      "summary": "Watch OpenAI’s Stacey Wang and Craig Bruney, Mary O’Carroll of LECG, and Cooley’s Richard Segal explore how AI can help in-house legal teams connect business context, build reusable workflows and get more from outside counsel.",
-      "url": "https://openai.com/business/learn/connected-intelligence-for-in-house-legal",
-      "image": null,
-      "publishedAt": "Mon, 23 Nov 2026 08:00:00 GMT",
-      "source": "OpenAI Blog",
-      "category": "general",
-      "tags": [
-        "ai",
-        "research",
-        "models"
-      ]
-    },
-    {
-      "id": "aHR0cHM6Ly9vcGVu",
-      "title": "Richpanel helps companies automate 50% of support in 30 days",
-      "summary": "Richpanel uses GPT-6 Astra and GPT-6.1 Sol to equip its AI support agents with tools and procedures, and GPT-6 Luna for their conversations.",
-      "url": "https://openai.com/business/customer-stories/richpanel-ai-customer-support",
-      "image": null,
-      "publishedAt": "Mon, 23 Nov 2026 08:00:00 GMT",
-      "source": "OpenAI Blog",
-      "category": "general",
-      "tags": [
-        "ai",
-        "research",
-        "models"
-      ]
-    },
-    {
-      "id": "aHR0cHM6Ly90aGVz",
-      "title": "The Sequence Radar - Issue #977: Last Week in AI: The Robots Are Thriving. The Shareholders Need a Minute.",
-      "summary": "A record IPO, billions for biology, and a possible mathematical breakthrough. Apparently, the future still has to justify its valuation.",
-      "url": "https://thesequence.substack.com/p/the-sequence-radar-issue-977-last",
-      "image": "https://substackcdn.com/image/fetch/$s_!92El!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fcff6f05c-e769-41bc-a9c8-8934c82ed2c0_1672x941.jpeg",
-      "publishedAt": "Sun, 22 Nov 2026 12:03:14 GMT",
-      "source": "TheSequence",
-      "category": "general",
-      "tags": [
-        "ai",
-        "ml",
-        "research"
       ]
     },
     {
@@ -1122,81 +1568,6 @@
       ]
     },
     {
-      "id": "aHR0cHM6Ly9hd3Mu",
-      "title": "How Standard Bank Group automates AI risk assessment for generative AI",
-      "summary": "Standard Bank Group automated the evidence behind its generative AI approval gates. Working with AWS Professional Services, the bank built an assessment in its own AWS account that scores each use case against international AI standards and its own policies using LLM-as-a-judge on Amazon Bedrock, giving risk committees consistent, traceable evidence.",
-      "url": "https://aws.amazon.com/blogs/machine-learning/how-standard-bank-group-automates-ai-risk-assessment-for-generative-ai/",
-      "image": null,
-      "publishedAt": "Fri, 20 Nov 2026 20:37:31 +0000",
-      "source": "AWS Machine Learning",
-      "category": "saas",
-      "tags": [
-        "cloud",
-        "mlops",
-        "enterprise"
-      ]
-    },
-    {
-      "id": "aHR0cHM6Ly9hd3Mu",
-      "title": "Announcing Amazon Textract Insights: Verifiable generative AI for documents",
-      "summary": "Announcing the general availability of Amazon Textract Insights, a new generative AI feature of Amazon Textract. Describe the fields you need in natural language, submit a document or a mixed packet, and receive structured results with a confidence score and page-level grounding for each value, with no model training required.",
-      "url": "https://aws.amazon.com/blogs/machine-learning/announcing-amazon-textract-insights-verifiable-generative-ai-for-documents/",
-      "image": null,
-      "publishedAt": "Fri, 20 Nov 2026 20:22:00 +0000",
-      "source": "AWS Machine Learning",
-      "category": "saas",
-      "tags": [
-        "cloud",
-        "mlops",
-        "enterprise"
-      ]
-    },
-    {
-      "id": "aHR0cHM6Ly9zdHJh",
-      "title": "2026.47: Down in DC",
-      "summary": "The best Stratechery content from the week of November 16, 2026, including obituaries and exceptionalism, arguments about agents, and Ben gets a Duo.",
-      "url": "https://stratechery.com/2026/down-in-dc/",
-      "image": null,
-      "publishedAt": "Fri, 20 Nov 2026 19:09:57 +0000",
-      "source": "Stratechery",
-      "category": "thought-leadership",
-      "tags": [
-        "analysis",
-        "strategy",
-        "ai"
-      ]
-    },
-    {
-      "id": "aHR0cHM6Ly90aGVz",
-      "title": "The Sequence Robotics - Issue #976: Robots Need Schools, Not Just Brains",
-      "summary": "The $500 million Genesis AI bet on hands, human experience, and teaching machines to learn",
-      "url": "https://thesequence.substack.com/p/the-sequence-robotics-issue-976-robots",
-      "image": "https://substackcdn.com/image/fetch/$s_!oyS1!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F5d2949a2-cc80-431d-b32a-f52a6f3194d9_1280x720.jpeg",
-      "publishedAt": "Fri, 20 Nov 2026 12:11:34 GMT",
-      "source": "TheSequence",
-      "category": "general",
-      "tags": [
-        "ai",
-        "ml",
-        "research"
-      ]
-    },
-    {
-      "id": "aHR0cHM6Ly9zdHJh",
-      "title": "Sharp Tech on Video: Jensen’s Not Coming Back, AI Shopping, The iPhone Duo",
-      "summary": "Sharp Tech is, for the first time, available on video. You have three ways to consume it: YouTube, Spotify, and here on Stratechery",
-      "url": "https://stratechery.com/2026/sharp-tech-on-video-jensens-not-coming-back-ai-shopping-the-iphone-duo/",
-      "image": null,
-      "publishedAt": "Fri, 20 Nov 2026 11:00:00 +0000",
-      "source": "Stratechery",
-      "category": "thought-leadership",
-      "tags": [
-        "analysis",
-        "strategy",
-        "ai"
-      ]
-    },
-    {
       "id": "aHR0cHM6Ly9uZXdz",
       "title": "The Pulse: Is Amazon’s writing culture collapsing because of AI?",
       "summary": "Also: Anthropic goes public with the largest-ever IPO, Meta frantically reverses shutdown of popular AI coding harness Conductor, and more",
@@ -1226,70 +1597,24 @@
       ]
     },
     {
-      "id": "aHR0cHM6Ly93d3cu",
-      "title": "Salesforce Data: Record Cyber Week Expected to Deliver $75.8B in AI-Driven Sales",
-      "summary": "Retailers with shopper agents set to score big as consumers turn to AI and personal agents to find deals this holiday season",
-      "url": "https://www.salesforce.com/news/stories/cyber-week-ai-sales-2026/",
-      "image": null,
-      "publishedAt": "Thu, 19 Nov 2026 13:00:00 +0000",
-      "source": "Salesforce News",
-      "category": "saas",
-      "tags": [
-        "crm",
-        "enterprise",
-        "ai"
-      ]
-    },
-    {
-      "id": "aHR0cHM6Ly93d3cu",
-      "title": "Salesforce to Lead Consortium Bringing Trusted American SI to Global Markets",
-      "summary": "Commerce designation supports Salesforce’s delivery of governed data, model choice, and agents that modernize government services and business operations",
-      "url": "https://www.salesforce.com/news/press-releases/2026/11/19/salesforce-si-export-consortium/",
-      "image": null,
-      "publishedAt": "Thu, 19 Nov 2026 13:00:00 +0000",
-      "source": "Salesforce News",
-      "category": "saas",
-      "tags": [
-        "crm",
-        "enterprise",
-        "ai"
-      ]
-    },
-    {
-      "id": "aHR0cHM6Ly90aGVz",
-      "title": "The Sequence Opinion - Issue #975: The Architecture of Agentic Swarms",
-      "summary": "How to design systems that explore together and verify their work",
-      "url": "https://thesequence.substack.com/p/the-sequence-opinion-issue-975-the",
-      "image": "https://substackcdn.com/image/fetch/$s_!DiVi!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd8ca29d2-49df-44b2-888b-045137108395_1280x720.jpeg",
-      "publishedAt": "Thu, 19 Nov 2026 11:38:31 GMT",
-      "source": "TheSequence",
-      "category": "general",
-      "tags": [
-        "ai",
-        "ml",
-        "research"
-      ]
-    },
-    {
-      "id": "aHR0cHM6Ly9zdHJh",
-      "title": "An Interview With Eric Seufert About Agentic Commerce",
-      "summary": "An interview with Eric Seufert about agentic commerce, including why he thinks ads will be the answer, and why I want retailers who cater to agents.",
-      "url": "https://stratechery.com/2026/an-interview-with-eric-seufert-about-agentic-commerce/",
-      "image": null,
-      "publishedAt": "Thu, 19 Nov 2026 11:00:00 +0000",
-      "source": "Stratechery",
-      "category": "thought-leadership",
-      "tags": [
-        "analysis",
-        "strategy",
-        "ai"
-      ]
-    },
-    {
       "id": "aHR0cHM6Ly9kZWVw",
       "title": "Introducing Gemini 4 Neon",
       "summary": "",
       "url": "https://deepmind.google/blog/introducing-gemini-4-neon/",
+      "image": null,
+      "publishedAt": "Wed, 18 Nov 2026 21:35:43 +0000",
+      "source": "Google DeepMind",
+      "category": "general",
+      "tags": [
+        "ai",
+        "research"
+      ]
+    },
+    {
+      "id": "aHR0cHM6Ly9kZWVw",
+      "title": "Introducing Gemini 4 Live & Gemini 4 Live Translate",
+      "summary": "",
+      "url": "https://deepmind.google/blog/introducing-gemini-4-live-and-gemini-4-live-translate/",
       "image": null,
       "publishedAt": "Wed, 18 Nov 2026 21:35:43 +0000",
       "source": "Google DeepMind",
@@ -1343,36 +1668,6 @@
       ]
     },
     {
-      "id": "aHR0cHM6Ly93d3cu",
-      "title": "MAI Cyber 2 Flash",
-      "summary": "Discussion | Link",
-      "url": "https://www.producthunt.com/products/mai-image-2-3",
-      "image": null,
-      "publishedAt": "2026-11-18T16:19:04.000Z",
-      "source": "Product Hunt AI",
-      "category": "saas",
-      "tags": [
-        "ai",
-        "products",
-        "launches"
-      ]
-    },
-    {
-      "id": "aHR0cHM6Ly9zdHJh",
-      "title": "Nvidia Earnings; Office Convergence; OS Wars, AI Edition",
-      "summary": "Nvidia's earnings were boring, and also a statement as to why Jensen Huang probably isn't coming back; then, Microsoft and Anthropic ship dueling operating system updates.",
-      "url": "https://stratechery.com/2026/nvidia-earnings-office-convergence-os-wars-ai-edition/",
-      "image": null,
-      "publishedAt": "Wed, 18 Nov 2026 11:00:00 +0000",
-      "source": "Stratechery",
-      "category": "thought-leadership",
-      "tags": [
-        "analysis",
-        "strategy",
-        "ai"
-      ]
-    },
-    {
       "id": "aHR0cHM6Ly9ibG9n",
       "title": "Ignite 2026: Building the frontier ecosystem",
       "summary": "Satya Nadella, Microsoft Chairman and CEO, delivered the opening keynote at Ignite in San Francisco this morning. Here is an edited version of his remarks. This week is about two things: First is how we capitalize on new capabilities that are growing exponentially. And second is how do we build the capability to deal with... The post Ignite 2026: Building the frontier ecosystem appeared first on The Official Microsoft Blog.",
@@ -1388,36 +1683,6 @@
       ]
     },
     {
-      "id": "aHR0cHM6Ly93d3cu",
-      "title": "Salesforce and Microsoft Announce Copilotforce, Bringing Salesforce Customer Context and Sales Workflows to Microsoft Copilot",
-      "summary": "New integrations bring Salesforce customer context and sales workflows into Microsoft Copilot, enable real-time CRM collaboration in Microsoft Teams, and connect Salesforce Data 360 with Microsoft Fabric through bidirectional zero-copy data access. Accenture is serving as design and implementation partner along with being customer zero, deploying the integrations in its own global sales organization. SAN […]",
-      "url": "https://www.salesforce.com/news/stories/copilotforce-announcement/",
-      "image": null,
-      "publishedAt": "Tue, 17 Nov 2026 18:05:00 +0000",
-      "source": "Salesforce News",
-      "category": "saas",
-      "tags": [
-        "crm",
-        "enterprise",
-        "ai"
-      ]
-    },
-    {
-      "id": "aHR0cHM6Ly93d3cu",
-      "title": "Informatica from Salesforce brings Trusted Enterprise Data into Microsoft Copilot, Microsoft Foundry, and Microsoft Fabric to Accelerate AI & Analytics",
-      "summary": "Expanded Microsoft collaboration brings Informatica’s enterprise data intelligence directly into Microsoft Copilot for business users and Microsoft Foundry for AI developers, while strengthening trusted analytics across Microsoft Fabric. Announcement Highlights Informatica, a leader in AI-powered enterprise cloud data management, today announced an expanded collaboration with Microsoft at Microsoft Ignite 2026. The collaboration introduces a Microsoft […]",
-      "url": "https://www.salesforce.com/news/stories/informatica-trusted-enterprise-data-microsoft-collaboration/",
-      "image": null,
-      "publishedAt": "Tue, 17 Nov 2026 18:05:00 +0000",
-      "source": "Salesforce News",
-      "category": "saas",
-      "tags": [
-        "crm",
-        "enterprise",
-        "ai"
-      ]
-    },
-    {
       "id": "aHR0cHM6Ly9uZXdz",
       "title": "Inference engineering for software engineers",
       "summary": "When is the right time to drop APIs provided by the frontier AI labs, and what about choosing models & providers, caching, dedicated GPUs, KV cache concerns, and more? A practical deepdive",
@@ -1429,21 +1694,6 @@
       "tags": [
         "engineering",
         "saas",
-        "ai"
-      ]
-    },
-    {
-      "id": "aHR0cHM6Ly9zdHJh",
-      "title": "Apple Permissions Update, The New App Paradigm, My iPhone Duo Review",
-      "summary": "Apple doesn't ruin the Mac, but they don't fix the agent problem, raising questions if they can think outside the app paradigm. Then, my iPhone Duo review.",
-      "url": "https://stratechery.com/2026/apple-permissions-update-the-new-app-paradigm-my-iphone-duo-review/",
-      "image": null,
-      "publishedAt": "Tue, 17 Nov 2026 11:00:00 +0000",
-      "source": "Stratechery",
-      "category": "thought-leadership",
-      "tags": [
-        "analysis",
-        "strategy",
         "ai"
       ]
     },
@@ -1477,36 +1727,6 @@
       ]
     },
     {
-      "id": "aHR0cHM6Ly9uZXdz",
-      "title": "Software engineering after code becomes cheap with Satya Nadella",
-      "summary": "Microsoft CEO Satya Nadella on AI’s impact on software engineering, code verification, and engineers’ careers.",
-      "url": "https://newsletter.pragmaticengineer.com/p/software-engineering-after-code-becomes",
-      "image": null,
-      "publishedAt": "Mon, 16 Nov 2026 13:33:48 GMT",
-      "source": "The Pragmatic Engineer",
-      "category": "saas",
-      "tags": [
-        "engineering",
-        "saas",
-        "ai"
-      ]
-    },
-    {
-      "id": "aHR0cHM6Ly9uZXdz",
-      "title": "The Pulse: What can we learn from the Railway hack?",
-      "summary": "Also: native mobile and frontend jobs are disappearing, how trust helps an “AI-native” engineering team to succeed, Carta starts selling a coding harness, and more",
-      "url": "https://newsletter.pragmaticengineer.com/p/the-pulse-what-can-we-learn-from-114",
-      "image": "https://substackcdn.com/image/fetch/$s_!qBog!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F7cde86f6-c46b-4000-9c17-7754eab47daa_1330x1418.png",
-      "publishedAt": "Thu, 12 Nov 2026 18:53:19 GMT",
-      "source": "The Pragmatic Engineer",
-      "category": "saas",
-      "tags": [
-        "engineering",
-        "saas",
-        "ai"
-      ]
-    },
-    {
       "id": "aHR0cHM6Ly9kZWVw",
       "title": "Introducing Gemini 4 Hydrogen",
       "summary": "",
@@ -1518,21 +1738,6 @@
       "tags": [
         "ai",
         "research"
-      ]
-    },
-    {
-      "id": "aHR0cHM6Ly93d3cu",
-      "title": "New Data: Holiday Shoppers Will Rely on Agents. Retailers Must Be Ready.",
-      "summary": "A Salesforce survey shows that holiday shoppers are using AI agents for research and advice — almost 20% of shoppers now say that AI is their first stop on the way to the store — but most aren’t ready to let AI click Buy Now.",
-      "url": "https://www.salesforce.com/news/stories/ai-first-holiday/",
-      "image": null,
-      "publishedAt": "Thu, 12 Nov 2026 18:00:00 +0000",
-      "source": "Salesforce News",
-      "category": "saas",
-      "tags": [
-        "crm",
-        "enterprise",
-        "ai"
       ]
     },
     {
@@ -1581,49 +1786,6 @@
     },
     {
       "id": "aHR0cHM6Ly93d3cu",
-      "title": "For AI Advice to Be Any Good, It Has to Actually Change the Outcome",
-      "summary": "Real-time AI video assistants need a new kind of test. Here’s how we built the necessary proving ground.",
-      "url": "https://www.salesforce.com/news/stories/visual-ai-assistants-ivg-lessons/",
-      "image": null,
-      "publishedAt": "Thu, 12 Nov 2026 16:00:00 +0000",
-      "source": "Salesforce News",
-      "category": "saas",
-      "tags": [
-        "crm",
-        "enterprise",
-        "ai"
-      ]
-    },
-    {
-      "id": "aHR0cHM6Ly9kZWVw",
-      "title": "AlphaGenome 2: Deciphering how cells read DNA to better understand disease",
-      "summary": "Predicting how DNA sequences and their variations impact specific human cell types and disease.",
-      "url": "https://deepmind.google/blog/alphagenome-2-deciphering-how-cells-read-dna-to-better-understand-disease/",
-      "image": null,
-      "publishedAt": "Wed, 11 Nov 2026 15:00:15 +0000",
-      "source": "Google DeepMind",
-      "category": "general",
-      "tags": [
-        "ai",
-        "research"
-      ]
-    },
-    {
-      "id": "aHR0cHM6Ly93d3cu",
-      "title": "Fable 5.2: Too Good",
-      "summary": "Reality is the only benchmark",
-      "url": "https://www.thealgorithmicbridge.com/p/claude-fable-52-too-good",
-      "image": "https://substack-post-media.s3.amazonaws.com/public/images/e57670d6-8db0-46c4-86da-26eb45d071f3_1920x1080.png",
-      "publishedAt": "Wed, 11 Nov 2026 00:05:45 GMT",
-      "source": "The Algorithmic Bridge",
-      "category": "thought-leadership",
-      "tags": [
-        "ai",
-        "analysis"
-      ]
-    },
-    {
-      "id": "aHR0cHM6Ly93d3cu",
       "title": "The missing quadrant in responses to AI",
       "summary": "Announcing STABL: Societal Transformation and AI Bottlenecks Lab",
       "url": "https://www.normaltech.ai/p/the-missing-quadrant-in-responses",
@@ -1634,49 +1796,6 @@
       "tags": [
         "ai",
         "critical",
-        "research"
-      ]
-    },
-    {
-      "id": "aHR0cHM6Ly9kZWVw",
-      "title": "Gemini 4 Carbon is now available",
-      "summary": "",
-      "url": "https://deepmind.google/blog/gemini-4-carbon-is-now-available/",
-      "image": null,
-      "publishedAt": "Tue, 10 Nov 2026 16:03:47 +0000",
-      "source": "Google DeepMind",
-      "category": "general",
-      "tags": [
-        "ai",
-        "research"
-      ]
-    },
-    {
-      "id": "aHR0cHM6Ly9uZXdz",
-      "title": "Software correctness & supply chain security, with Sean Allen",
-      "summary": "A deep conversation on the biggest challenges of developing with AI – while trying not to mention the phrase “AI” once. Why? To dig up the fundamentals that are as important as ever",
-      "url": "https://newsletter.pragmaticengineer.com/p/software-correctness",
-      "image": "https://substackcdn.com/image/youtube/w_728,c_limit/OrXKvOjR-vI",
-      "publishedAt": "Tue, 10 Nov 2026 15:00:21 GMT",
-      "source": "The Pragmatic Engineer",
-      "category": "saas",
-      "tags": [
-        "engineering",
-        "saas",
-        "ai"
-      ]
-    },
-    {
-      "id": "aHR0cHM6Ly9kZWVw",
-      "title": "Introducing AlphaProof Code: a breakthrough in verifying complex software at depth",
-      "summary": "AlphaProof Code agents wrote three million lines of proofs in Lean to verify Signal’s core encryption.",
-      "url": "https://deepmind.google/blog/introducing-alphaproof-code/",
-      "image": null,
-      "publishedAt": "Tue, 10 Nov 2026 12:02:28 +0000",
-      "source": "Google DeepMind",
-      "category": "general",
-      "tags": [
-        "ai",
         "research"
       ]
     },
@@ -1692,20 +1811,6 @@
       "tags": [
         "ai",
         "research",
-        "analysis"
-      ]
-    },
-    {
-      "id": "aHR0cHM6Ly93d3cu",
-      "title": "The AI Industry Thinks It Has a PR Problem. The Actual Problem Is Much Worse",
-      "summary": "The Democrats swept the midterms and owe their victory to the AI industry",
-      "url": "https://www.thealgorithmicbridge.com/p/the-ai-industry-thinks-it-has-a-pr",
-      "image": "https://substackcdn.com/image/fetch/$s_!tu1P!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F30dd0a4c-8ff1-45d8-b7bb-f664101502b4_2216x1327.jpeg",
-      "publishedAt": "Thu, 05 Nov 2026 11:55:56 GMT",
-      "source": "The Algorithmic Bridge",
-      "category": "thought-leadership",
-      "tags": [
-        "ai",
         "analysis"
       ]
     },
@@ -1872,21 +1977,6 @@
         "ai",
         "critical",
         "research"
-      ]
-    },
-    {
-      "id": "aHR0cHM6Ly9pbXBv",
-      "title": "Import AI 476: Creativity and RSI; worse-than-China open weight models; AI goes to space",
-      "summary": "Will we give robots the moon?",
-      "url": "https://importai.substack.com/p/import-ai-476-creativity-and-rsi",
-      "image": "https://substackcdn.com/image/youtube/w_728,c_limit/4v837X1Py4M",
-      "publishedAt": "Mon, 12 Oct 2026 12:30:39 GMT",
-      "source": "Import AI",
-      "category": "general",
-      "tags": [
-        "ai",
-        "research",
-        "analysis"
       ]
     },
     {
@@ -2175,5 +2265,5 @@
       ]
     }
   ],
-  "lastUpdated": "2026-11-30T14:07:19.980Z"
+  "lastUpdated": "2026-12-07T14:06:39.369Z"
 }
